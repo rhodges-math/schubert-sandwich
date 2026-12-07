@@ -1,0 +1,35 @@
+import SchubertSandwich.Encodings.Encoding
+import SchubertSandwich.Encodings.Polyhedron
+import SchubertSandwich.Encodings.Instances
+import SchubertSandwich.Encodings.Parse
+import SchubertSandwich.Encodings.IntEncode
+import SchubertSandwich.Encodings.UnaryEncoding
+import SchubertSandwich.Encodings.PolytopeEncode
+import SchubertSandwich.Encodings.RationalWords
+import SchubertSandwich.Encodings.BoundedPermutations
+import SchubertSandwich.Encodings.BoundedSortingQuery
+import SchubertSandwich.Encodings.FiniteCodeOrder
+import SchubertSandwich.Encodings.FinitePermutationOrbitFP
+import SchubertSandwich.Encodings.FixedFieldFP
+import SchubertSandwich.Encodings.IntegerQueries
+import SchubertSandwich.Encodings.NaturalBits
+import SchubertSandwich.Encodings.BitCount
+import SchubertSandwich.Encodings.NaturalRecord
+import SchubertSandwich.Encodings.UnaryBounds
+import SchubertSandwich.Encodings.PermutationCodeFP
+import SchubertSandwich.Encodings.PermutationCodeCorrectness
+import SchubertSandwich.Encodings.PermutationCodeValidation
+import SchubertSandwich.Encodings.BitstringLists
+import SchubertSandwich.Encodings.PermutationCodeWrite
+import SchubertSandwich.Encodings.NaturalBinaryOutput
+import SchubertSandwich.Encodings.WordWidths
+import SchubertSandwich.Encodings.DeterminantParity
+import SchubertSandwich.Encodings.FixedPermutations
+import SchubertSandwich.Encodings.PermutationInjective
+import SchubertSandwich.Encodings.BitstringTableTransform
+
+/-!
+# Encodings and polynomial-time parsing
+
+This module collects binary list and integer encodings and their polynomial-time operations.
+-/

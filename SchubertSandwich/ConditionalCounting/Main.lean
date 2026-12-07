@@ -1,0 +1,8 @@
+import SchubertSandwich.ConditionalCounting.ExceptionalValues
+import SchubertSandwich.ConditionalCounting.AdjointExpansion
+import SchubertSandwich.ConditionalCounting.FiberContinuation
+import SchubertSandwich.ConditionalCounting.ContractionFamilies
+import SchubertSandwich.ConditionalCounting.IntegerWireLists
+import SchubertSandwich.ConditionalCounting.AxisCube
+
+/-! # Local geometry of exact fiber counts -/

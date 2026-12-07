@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use or adapt this code, please cite this repository."
+type: software
+title: "schubert-sandwich: Lean verification of A Schubert Sandwich: #P-Hardness and Conditional Completeness"
+abstract: >-
+  A Lean 4 formalization of R. Hodges and H. Yin, "A Schubert Sandwich:
+  #P-Hardness and Conditional Completeness": a polynomial-time metric
+  reduction from #SAT on 3-CNF formulas to type A Schubert structure constants
+  on single-cycle Pieri inputs,
+  with the coefficient congruent to #SAT modulo 2^s (Theorem 1.1), so that
+  deciding whether a coefficient is odd is ParityP-complete (Corollary 1.2); a
+  metric reduction from the zero-one permanent to Monk inputs, on which the
+  restriction is #P-complete (Theorem 1.3); a common-witness BP.#P sandwich of
+  two polynomial-time predicates with expected gap at most 2^-s (Theorem 1.4);
+  membership in #P^NP with one NP query per branch (Theorem 1.7) and of the
+  bounded threshold problem in NP (Corollary 1.8); and membership in #P under
+  Zimand's circuit hardness hypothesis, taken as an explicit hypothesis (Theorem 1.9),
+  together with every other statement of the paper. The accompanying libraries
+  develop Schubert structure constants as generic intersection numbers and as
+  Schubert-polynomial structure constants, relativized, randomized and
+  space-bounded complexity classes, range avoidance, Valiant's theorem on the
+  permanent, Milnor's bound and roadmap paths for real algebraic sets, and
+  uniform parallel algorithms of Renegar, Neff and Borodin.
+authors:
+  - family-names: Hodges
+    given-names: Reuven
+version: "1.0.0"
+repository-code: "https://github.com/rhodges-math/schubert-sandwich"
+license: Apache-2.0
+keywords:
+  - Lean 4
+  - Mathlib
+  - formalization
+  - Schubert calculus
+  - Schubert structure constants
+  - counting complexity
+  - permanent
+  - real algebraic geometry
+references:
+  - type: article
+    title: "A Schubert Sandwich: #P-Hardness and Conditional Completeness"
+    authors:
+      - family-names: Hodges
+        given-names: Reuven
+      - family-names: Yin
+        given-names: Hanzhang
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2612.11453"
+        description: "arXiv identifier"
+      - type: url
+        value: "https://arxiv.org/abs/2612.11453"

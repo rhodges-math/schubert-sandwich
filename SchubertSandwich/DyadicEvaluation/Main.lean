@@ -1,0 +1,48 @@
+import SchubertSandwich.DyadicEvaluation.Arctangent
+import SchubertSandwich.DyadicEvaluation.ArctanIntegers
+import SchubertSandwich.DyadicEvaluation.ArctanFP
+import SchubertSandwich.DyadicEvaluation.PiFP
+import SchubertSandwich.DyadicEvaluation.TrigIntegers
+import SchubertSandwich.DyadicEvaluation.TrigFP
+import SchubertSandwich.DyadicEvaluation.FullTrigFP
+import SchubertSandwich.DyadicEvaluation.Trigonometric
+import SchubertSandwich.DyadicEvaluation.AngleDoubling
+import SchubertSandwich.DyadicEvaluation.Phases
+import SchubertSandwich.DyadicEvaluation.Products
+import SchubertSandwich.RationalRotations.JetCalculus
+import SchubertSandwich.DyadicEvaluation.JetSums
+import SchubertSandwich.DyadicEvaluation.MatrixProducts
+import SchubertSandwich.RationalRotations.JetLinear
+import SchubertSandwich.DyadicEvaluation.RadialJets
+import SchubertSandwich.DyadicEvaluation.RadialIntegers
+import SchubertSandwich.DyadicEvaluation.RadialFP
+import SchubertSandwich.DyadicEvaluation.PhaseFP
+import SchubertSandwich.DyadicEvaluation.Rotations.AngularJets
+import SchubertSandwich.DyadicEvaluation.Rotations.AngularIntegers
+import SchubertSandwich.DyadicEvaluation.Rotations.AngularFP
+import SchubertSandwich.DyadicEvaluation.Rotations.JetCoordinates
+import SchubertSandwich.DyadicEvaluation.Rotations.PolarScalars
+import SchubertSandwich.DyadicEvaluation.Rotations.PolarProducts
+import SchubertSandwich.DyadicEvaluation.Rotations.PolarJets
+import SchubertSandwich.DyadicEvaluation.Rotations.PolarIntegerFactors
+import SchubertSandwich.DyadicEvaluation.Arithmetic.IntegerJets
+import SchubertSandwich.DyadicEvaluation.Rotations.PolarIntegerData
+import SchubertSandwich.DyadicEvaluation.Rotations.PolarIntegerBounds
+import SchubertSandwich.DyadicEvaluation.Rotations.PolarFP
+import SchubertSandwich.DyadicEvaluation.Arithmetic.DyadicTruncationFP
+import SchubertSandwich.DyadicEvaluation.Arithmetic.NatMatrixJets
+import SchubertSandwich.DyadicEvaluation.Arithmetic.NatJetEncoding
+import SchubertSandwich.DyadicEvaluation.Arithmetic.NatJetLoopWords
+import SchubertSandwich.DyadicEvaluation.Arithmetic.RealBlocks
+import SchubertSandwich.DyadicEvaluation.Arithmetic.RealJetBlocks
+import SchubertSandwich.DyadicEvaluation.Rotations.EmbeddedPolarFP
+import SchubertSandwich.DyadicEvaluation.Rotations.FactorLoopFP
+import SchubertSandwich.DyadicEvaluation.Rotations.FactorLoopError
+import SchubertSandwich.DyadicEvaluation.Rotations.FactorJetBounds
+import SchubertSandwich.DyadicEvaluation.Rotations.FactorJetError
+
+/-!
+# Rational evaluations with quantitative error bounds
+
+This module collects finite rational series and their certified approximation bounds.
+-/

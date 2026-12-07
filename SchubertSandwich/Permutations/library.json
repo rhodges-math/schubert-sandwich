@@ -1,0 +1,366 @@
+{
+  "name": "Permutations",
+  "version": "0.2.0",
+  "repository": "rhodges-math/schubert-forward-stability",
+  "commit": "9e24417",
+  "ownership": "owned",
+  "files": [
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Classes/Boolean/BooleanSupport.lean",
+      "target": "SchubertSandwich/Permutations/Classes/Boolean/BooleanSupport.lean",
+      "source_sha256": "35623b702da21399c3125e49c094bddfc6b29c1f14a65c227f0c1f400cbaf66f",
+      "ownership": "owned",
+      "initial_sha256": "74441cffa7bca1f636f5c1bff40c3c0ed1a821ffd44f7f219bf78e1380ff9a09"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Classes/Boolean.lean",
+      "target": "SchubertSandwich/Permutations/Classes/Boolean.lean",
+      "source_sha256": "42184a216c252e92ad718e43b93d7726cfe4da5ec9dc86af2391ad79f6c52e22",
+      "ownership": "owned",
+      "initial_sha256": "cd03f3f18201941851858c09c546c7f9cc6e30c909809b237411825544d80c25"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Classes/CycleWord.lean",
+      "target": "SchubertSandwich/Permutations/Classes/CycleWord.lean",
+      "source_sha256": "f3b22ea962fd8bfbfbb5d3c912ddb0126544abd1ab831b7e99812273fac1394d",
+      "ownership": "owned",
+      "initial_sha256": "4c4a2f290e3355cdabfdca5c4794344b448e84073a23ea5ccae99c3c356dfdd4"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Classes/DescentDiamonds.lean",
+      "target": "SchubertSandwich/Permutations/Classes/DescentDiamonds.lean",
+      "source_sha256": "e040e698d2567d38840f104648071b1544311e6a1556db6c64a701c0504f019e",
+      "ownership": "owned",
+      "initial_sha256": "f11e7b2815317a626a193c768c0b30ef23d9d97d664785dca46e74e31c57e935"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Classes/FiniteWords.lean",
+      "target": "SchubertSandwich/Permutations/Classes/FiniteWords.lean",
+      "source_sha256": "89617207a8aef5c8c792aeda6f1423a7824ce697c5ebc6502c9c3540f4f83271",
+      "ownership": "owned",
+      "initial_sha256": "56fc79dcb756c2c455f2c348fe9133a990543315c9985da7450536d585db5c04"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Classes/Intervals/WordCuts.lean",
+      "target": "SchubertSandwich/Permutations/Classes/Intervals/WordCuts.lean",
+      "source_sha256": "1c9abb041827474802a6e1e62cef5521e568bbadc1025c7c7d6ac7e45772842d",
+      "ownership": "owned",
+      "initial_sha256": "ae4e5808e6d04ce5be153139e5f853a0e9b66fa8c37de30cd44b188662c4c8ed"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Classes/LexWord.lean",
+      "target": "SchubertSandwich/Permutations/Classes/LexWord.lean",
+      "source_sha256": "7fd79eee761a5ddce67f7244989bdd4401298db5d4b8995ce0d6fe8b8e176bda",
+      "ownership": "owned",
+      "initial_sha256": "c84f2de642bd8642c9e01db81732309f4186fccbbaba9617d4f34d0b3218d295"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Classes/LongestWords.lean",
+      "target": "SchubertSandwich/Permutations/Classes/LongestWords.lean",
+      "source_sha256": "104f4d658605bf5fa8b0679a9f11ca474a0fa193f1868bbb9c8944eb04ed886d",
+      "ownership": "owned",
+      "initial_sha256": "ea0504f7dd878027dc72fd9ed29d9f2857096e5e1b9974ceae54583e82107d9e"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Classes/PivotRank.lean",
+      "target": "SchubertSandwich/Permutations/Classes/PivotRank.lean",
+      "source_sha256": "df1101a4499588706110875ef1bc26893137cfcb3d7579cdfce7fc2e810ebe01",
+      "ownership": "owned",
+      "initial_sha256": "7facd89de4c671dbe26d7c45dc6115f7741acc8a38369982ad0230471b347122"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Classes/PositiveEvaluation.lean",
+      "target": "SchubertSandwich/Permutations/Classes/PositiveEvaluation.lean",
+      "source_sha256": "b432ced7cbfb91660b0bdaec16ec6213c89eeef70e20d371c9f96c291d2f5e0a",
+      "ownership": "owned",
+      "initial_sha256": "f5699ebfb301454995a685dc07f2474cc6a1da2a21d55c40bf7c2dc60059e061"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Classes/ReducedWords.lean",
+      "target": "SchubertSandwich/Permutations/Classes/ReducedWords.lean",
+      "source_sha256": "f541165634daecc48629efe404a94bc799b377a1d4c34a97a2a51bcb9f25185b",
+      "ownership": "owned",
+      "initial_sha256": "0d16f98bdf1d9e3272b20c3f3629fbc55194602bd7da6d15b46d473f7158fe56"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Classes/SortingEvaluation.lean",
+      "target": "SchubertSandwich/Permutations/Classes/SortingEvaluation.lean",
+      "source_sha256": "8d122f128f32619361b9f6af8481e3f4fb3db3f5ba5224a06b1d2ef2d1bf513c",
+      "ownership": "owned",
+      "initial_sha256": "9edfd17fbbdd234f53ed9a5a9a6231a9206127997d3543ac26d5926f14a33fea"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Classes/WordExchange.lean",
+      "target": "SchubertSandwich/Permutations/Classes/WordExchange.lean",
+      "source_sha256": "39bd5f52d2741a3ffde8880ddc1ab1b83f6bb131f7123b7c58669e9ec4c1e71f",
+      "ownership": "owned",
+      "initial_sha256": "9b6d78879b257b481e5215bff7caac4ca2b33cdfad51d143d2be3060aaf14474"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Classes/WordInversions.lean",
+      "target": "SchubertSandwich/Permutations/Classes/WordInversions.lean",
+      "source_sha256": "b274732f49528495b5e00112697b87ec6e37f1f37bd70989cb4f3146a0199335",
+      "ownership": "owned",
+      "initial_sha256": "d1d699ab9abc0bcbf7b6bb91bde6f1ed6b0f0d95a43882e989766f4d1f4508bf"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Classes/WordRoots.lean",
+      "target": "SchubertSandwich/Permutations/Classes/WordRoots.lean",
+      "source_sha256": "6c3ddb3652b4b47193c3073ba5f865fee5fc52fd2a8c07fe7e95ec105a9c3dea",
+      "ownership": "owned",
+      "initial_sha256": "dac63f539c9f3567cd21536d2e0730d54732dda6ed31eec62a998a22e0dedd8a"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Finitary/Basic.lean",
+      "target": "SchubertSandwich/Permutations/Finitary/Basic.lean",
+      "source_sha256": "2c187d3ef6d7895b03c084812926550f41858de431d7f53ba7ab8e8145c163f8",
+      "ownership": "owned",
+      "initial_sha256": "2c187d3ef6d7895b03c084812926550f41858de431d7f53ba7ab8e8145c163f8"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Finitary/Bounds.lean",
+      "target": "SchubertSandwich/Permutations/Finitary/Bounds.lean",
+      "source_sha256": "f28ee394772e8b21e3bd55b07e6896ff488680bd1e1993a0222149e628fe2347",
+      "ownership": "owned",
+      "initial_sha256": "c188d41889eab2673fbd66d5cb11ee64cf2d96d696de8b9b7227bbc7cf674e05"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Finitary/Finite.lean",
+      "target": "SchubertSandwich/Permutations/Finitary/Finite.lean",
+      "source_sha256": "dc5c01c0794b92dfa1f07d769f054b9138d95996b4d557ad4f43f1b0060af4d3",
+      "ownership": "owned",
+      "initial_sha256": "e2962fa3486a88f84658f04badfde7cee0eeb79bdbba9d8dad04cb490dcdc723"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Finitary/LengthBounds.lean",
+      "target": "SchubertSandwich/Permutations/Finitary/LengthBounds.lean",
+      "source_sha256": "e5ec7bd139e679a91c8a29c7b08e959da9e5bee74fa07e0dd748fc880a677f54",
+      "ownership": "owned",
+      "initial_sha256": "3845d5a2a95aab659c81bfda618aa9bdbdc81d04a7ddfc76a9daff60a473371a"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Finitary/Longest.lean",
+      "target": "SchubertSandwich/Permutations/Finitary/Longest.lean",
+      "source_sha256": "7cabfb7b18d7d6e3e4e5b56d9958d960e12ac2ca692a6fa0e26b4a29161cc4d0",
+      "ownership": "owned",
+      "initial_sha256": "41d9b38aa2f316b08f51230e95e9855058444a51981116005738e0238a20bec0"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Finitary/Relative.lean",
+      "target": "SchubertSandwich/Permutations/Finitary/Relative.lean",
+      "source_sha256": "ed8939f8209dcd0cae5c66c44194cf9a9dcbaf24b234813e8a8acbce66af2410",
+      "ownership": "owned",
+      "initial_sha256": "d32674f56801224258f6a37df4d71a1f2fb342dbc6b454869f2bcc92f419c510"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Statistics/AdjacentLength.lean",
+      "target": "SchubertSandwich/Permutations/Statistics/AdjacentLength.lean",
+      "source_sha256": "15cff37db957dcad2aea77e5a9294dcafc6d26f8fd0845c3bee024b91783bca6",
+      "ownership": "owned",
+      "initial_sha256": "126ed8d992fef2abddaa81f5ed5240b95bb82cc2699e49b61c23f14836a01acb"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Statistics/DescentOrder.lean",
+      "target": "SchubertSandwich/Permutations/Statistics/DescentOrder.lean",
+      "source_sha256": "d8db021c00b38ac1a67ab590623570d3cdc80085aec9e1379d4a75954a9b766a",
+      "ownership": "owned",
+      "initial_sha256": "8a4621bf0136f8c0f33f87de87fc928ed89ecd3c2a9518cdf1a0549e42a26bdb"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Statistics/Descents.lean",
+      "target": "SchubertSandwich/Permutations/Statistics/Descents.lean",
+      "source_sha256": "6888f2394bd75194857c9e7b71c8a4b38327a838586972fdf676b3565e7db362",
+      "ownership": "owned",
+      "initial_sha256": "977c7f83d397f04e6adc0d02620d9c398edc604b3a29865f81134a872e4324d6"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Statistics/ExchangeLength.lean",
+      "target": "SchubertSandwich/Permutations/Statistics/ExchangeLength.lean",
+      "source_sha256": "90a3ae0797233d869487c37596e2fd7657ce5bdcd5b79caf1e5ff751f324c94f",
+      "ownership": "owned",
+      "initial_sha256": "6053df7d8690e9404d7ac175d10a114473a7eaa53559626dd1af5e5f9a0897b4"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Statistics/ExchangeLengthPairs.lean",
+      "target": "SchubertSandwich/Permutations/Statistics/ExchangeLengthPairs.lean",
+      "source_sha256": "f948fb1c95f49e362ccfb54ff704d13a017599d45cc8208ed0da9756d3f06205",
+      "ownership": "owned",
+      "initial_sha256": "08abf150cc01abdca7222ee6fe705867ce972a1c40d9cffd0ea71f566873dd36"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Statistics/Inversions.lean",
+      "target": "SchubertSandwich/Permutations/Statistics/Inversions.lean",
+      "source_sha256": "900ec19bb5a298ab08756299c4ac5865bd7c12278b8459ff170173ae572b54a8",
+      "ownership": "owned",
+      "initial_sha256": "e2914fadc8db3a6f3f4c1e7bae068633284a16be5904043075bc79e4331b8a4a"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Statistics/LehmerCode.lean",
+      "target": "SchubertSandwich/Permutations/Statistics/LehmerCode.lean",
+      "source_sha256": "ce472f10e74a0a5482fd878bb750da199fa7f27fb3d1ab33a4e457870f36d95c",
+      "ownership": "owned",
+      "initial_sha256": "c4bf2ab28f2b5cd069eeffec17695a16d9832fe78b225807fddf300291963837"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Statistics/LehmerInjective.lean",
+      "target": "SchubertSandwich/Permutations/Statistics/LehmerInjective.lean",
+      "source_sha256": "b7a878cd6594d748f88e8218da41e6d04c8cab66909e96e54808acf14c6726e8",
+      "ownership": "owned",
+      "initial_sha256": "7be7793acb410f0505e81ed73863dc80a373069c6800bcbf4b38ef6fc2b1579b"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Statistics/LehmerRanks.lean",
+      "target": "SchubertSandwich/Permutations/Statistics/LehmerRanks.lean",
+      "source_sha256": "9110685a0052957b423862279b4baa6b0e1d90cd8c285f46b064246fb7ffec60",
+      "ownership": "owned",
+      "initial_sha256": "19b5548c9281f9c742a1c9fb29eaa10185f0a486844d2b3e4a61b7c15f98b366"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Statistics/LongestOrder.lean",
+      "target": "SchubertSandwich/Permutations/Statistics/LongestOrder.lean",
+      "source_sha256": "2a4ece3cc5299d94a1283b7d0fb02363cc8b3e45d9096e5032301abbac5c6c18",
+      "ownership": "owned",
+      "initial_sha256": "b03861f773596d47afe97399333c0c16179d548f559337542be28d63ab4d7c10"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Statistics/PivotCovers.lean",
+      "target": "SchubertSandwich/Permutations/Statistics/PivotCovers.lean",
+      "source_sha256": "692e2d59087e7e57fab70bb67ef6b3b02387f2ff19fb40e88a601b2ff5ad1aa6",
+      "ownership": "owned",
+      "initial_sha256": "51f6284115f3a7e7a6a41dbd451d8d4e2cee0f6f95db8b34d277601a4a893f42"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Statistics/RecordBound.lean",
+      "target": "SchubertSandwich/Permutations/Statistics/RecordBound.lean",
+      "source_sha256": "dfaf499566ef54aae392a80cf18adf2f209f3a350d1c046d138aa4dbdeb66bc1",
+      "ownership": "owned",
+      "initial_sha256": "95006c460c20499c5dfa65262927a0ee5960f6a3f855bfb58d9a932e11b94ef2"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Statistics/Records.lean",
+      "target": "SchubertSandwich/Permutations/Statistics/Records.lean",
+      "source_sha256": "5a7642a2ee75b6cb47c7367cdb5443d12c269c64cd320042a8b29870011c9ba9",
+      "ownership": "owned",
+      "initial_sha256": "2f51cc6f8b839341d62f2f934357818721d52583d1adfe751e90611577be384e"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Statistics/SuffixAscent.lean",
+      "target": "SchubertSandwich/Permutations/Statistics/SuffixAscent.lean",
+      "source_sha256": "ec1da6c0d4ccba992dcaa8c1682559e9ebade3a7c9b4dfb9ca88c293b879a21f",
+      "ownership": "owned",
+      "initial_sha256": "083b34288aff5bc86b5113f5cea600a888b5cd9d400af24a70a5f79cbd97dae5"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Statistics/SuffixAttainment.lean",
+      "target": "SchubertSandwich/Permutations/Statistics/SuffixAttainment.lean",
+      "source_sha256": "95910dfa6df08a407a861f66931518d1c0f9ca74020722ff95141163b5c79102",
+      "ownership": "owned",
+      "initial_sha256": "c40143edc8aaa6d7e1695e9dbbd697fb464bd86c33b4a20a01ffe09279576440"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Statistics/SuffixChoice.lean",
+      "target": "SchubertSandwich/Permutations/Statistics/SuffixChoice.lean",
+      "source_sha256": "a75e48ac0d569b2dbec075c554d5a9ccbc8894c3a5a0dbda445bdf2e098c9bd2",
+      "ownership": "owned",
+      "initial_sha256": "8caeda10b0e5dc2ad6e7890f0429cdb7ea6b1b508b6816d21325008d3b564e53"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Statistics/SuffixExchange.lean",
+      "target": "SchubertSandwich/Permutations/Statistics/SuffixExchange.lean",
+      "source_sha256": "3c53deea80b17269b94e95adf7ed4a876976c46b8b8cae28f3d792408361fcbf",
+      "ownership": "owned",
+      "initial_sha256": "255318c46031210fc02e40d6aafb127badf53dba50cfcb86e87b40b714a18d8f"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Statistics/SuffixExtrema.lean",
+      "target": "SchubertSandwich/Permutations/Statistics/SuffixExtrema.lean",
+      "source_sha256": "bae3fae3a7841ea0ea859f7f1f86930ba45d0d80f12d7f3152aff22a8ceef7af",
+      "ownership": "owned",
+      "initial_sha256": "306c88e4819d42ae0d69658332357a6dcccc6df06e80b5e1417578f0d605c89f"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Statistics/SuffixMaximum.lean",
+      "target": "SchubertSandwich/Permutations/Statistics/SuffixMaximum.lean",
+      "source_sha256": "4a9fa7ec01b35d67d160c75f2ebe716f7cc5377406872f1198fd10c7bb21de54",
+      "ownership": "owned",
+      "initial_sha256": "0bcc3267a015d9a11291a0fb2a360e53838a2e0c495fc88ce920923e5a7b3373"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Statistics/SuffixPivot.lean",
+      "target": "SchubertSandwich/Permutations/Statistics/SuffixPivot.lean",
+      "source_sha256": "8be41986957bfeb4f76e81756647eafc4dd54299d04cc60a3d8d93fb3694026d",
+      "ownership": "owned",
+      "initial_sha256": "8350dbece5e8e18f1589990bd9d5d8c62b9b50095815efd95a824f2950f334f1"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Statistics/SuffixRecords.lean",
+      "target": "SchubertSandwich/Permutations/Statistics/SuffixRecords.lean",
+      "source_sha256": "efa696b2814cddec91028b38dd84f0744d625a93306037f0bb6a5da4815756e6",
+      "ownership": "owned",
+      "initial_sha256": "7150bb6e4cc6d96b28c850f9fdced269a2c9f001886cdd8f87d8dc922c49f880"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/Permutations/Statistics/SuffixRecurrence.lean",
+      "target": "SchubertSandwich/Permutations/Statistics/SuffixRecurrence.lean",
+      "source_sha256": "b9af61747611fce693c4510570ebb6416203a16dc0dcb896dd0aa5da812f5ecc",
+      "ownership": "owned",
+      "initial_sha256": "8013223f0d64b4628b35bf02215d8c9ec03198080dd2b02f41d55d5200fcf3f9"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/TypeA/Permutations/AdjacentLength.lean",
+      "target": "SchubertSandwich/FlagVarieties/TypeA/Permutations/AdjacentLength.lean",
+      "source_sha256": "eae208798e4df5df61be48f861e034be4fb430414ac222dc59d071a6fe9958c2",
+      "ownership": "owned",
+      "initial_sha256": "8bad0d96e4c3a96c1e4206d079acb5413fcf4776fbbad82e017ca1b7c3a14ee0"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/TypeA/Permutations/AdjacentTranspositions.lean",
+      "target": "SchubertSandwich/FlagVarieties/TypeA/Permutations/AdjacentTranspositions.lean",
+      "source_sha256": "64196fac4b83e11b7e0e77ebefedec74b88b22abd28114ae510d756a6fc030f3",
+      "ownership": "owned",
+      "initial_sha256": "5cd98b9174efff6cb0742f45c0acb3bb66677b6b732ce7b1a0e8395db147de68"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/TypeA/Permutations/Basic.lean",
+      "target": "SchubertSandwich/FlagVarieties/TypeA/Permutations/Basic.lean",
+      "source_sha256": "125c58975921865d319d6dfb9aa0d85f592112c06d917e4de7c83aaedf50f0da",
+      "ownership": "owned",
+      "initial_sha256": "4aead2b23ddbebc4c35c794b9dc85c42427c5752d43861f86b75bf881979f831"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/TypeA/Permutations/Bruhat.lean",
+      "target": "SchubertSandwich/FlagVarieties/TypeA/Permutations/Bruhat.lean",
+      "source_sha256": "25c215a6479cfef46d17439b8f10231298336ed1a5a128bddb45532aeed9fbde",
+      "ownership": "owned",
+      "initial_sha256": "e301b06518691ab6273157cc5ca866019d48b75fa5464a52c99393e32885f766"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/TypeA/Permutations/BruhatCovers.lean",
+      "target": "SchubertSandwich/FlagVarieties/TypeA/Permutations/BruhatCovers.lean",
+      "source_sha256": "8e00f4d5b69a38644122181115066bdafb6cd175c8741d684fc72a2e19fcddd6",
+      "ownership": "owned",
+      "initial_sha256": "759c8156fb5f7c512d5d01cbdbe99f8ac921a062d8e2827563c39f371aa58cd1"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/TypeA/Permutations/EssentialBigrassmannian.lean",
+      "target": "SchubertSandwich/FlagVarieties/TypeA/Permutations/EssentialBigrassmannian.lean",
+      "source_sha256": "c8c778152c97b4606b58918be0b08c7d4939212ca16b049550af63bf67d89bee",
+      "ownership": "owned",
+      "initial_sha256": "4747299ec28e83ceaca08af39c362c4b4f0f57472929297c2a92f457c42a8e06"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/TypeA/Permutations/EssentialSet.lean",
+      "target": "SchubertSandwich/FlagVarieties/TypeA/Permutations/EssentialSet.lean",
+      "source_sha256": "230f2433dc1a3e94b0b01bd6fb9f34fb423338c0d7116040185192b21fd2233f",
+      "ownership": "owned",
+      "initial_sha256": "918dc6b9f45359da1ad7bbca2ff4cdba0818a5a205ea850584b2212efcd71c94"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/TypeA/Permutations/RotheDiagram.lean",
+      "target": "SchubertSandwich/FlagVarieties/TypeA/Permutations/RotheDiagram.lean",
+      "source_sha256": "e41d773ff7c6eaa5d24dbe4e9c0dc343992e7eeabb18e55874d910e0e06d423a",
+      "ownership": "owned",
+      "initial_sha256": "1db68337540e7291738939c203e44e8647021f72823a73afe99ed0054c77e694"
+    }
+  ]
+}

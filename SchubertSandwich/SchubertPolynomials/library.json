@@ -1,0 +1,632 @@
+{
+  "name": "SchubertPolynomials",
+  "version": "0.2.0",
+  "repository": "rhodges-math/schubert-forward-stability",
+  "commit": "9e24417",
+  "ownership": "owned",
+  "files": [
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Backward/GreatestWitness.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Backward/GreatestWitness.lean",
+      "source_sha256": "f9d00d6b75563162754baa3882818574f62cedfb097eecb09a6076482a2b1f9b",
+      "ownership": "owned",
+      "initial_sha256": "916b171241a315ebd836b705338b0a0ecd6fa1e5268206d03c20b3ffa670d45d"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Backward/Identity.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Backward/Identity.lean",
+      "source_sha256": "748d38890328772ba6f2d87dce0c4bc8f60696c2032e852ef1bf7f8d42c074e7",
+      "ownership": "owned",
+      "initial_sha256": "fca09d7e00fdcdaad261ee977c72a24a5c0fa7f272c26a44163dfcb7c356499a"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Backward/Stabilization.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Backward/Stabilization.lean",
+      "source_sha256": "48063d3535366a79ec347d212e898f38cd827599a08f57a76f03703639a0cbfd",
+      "ownership": "owned",
+      "initial_sha256": "b5f984fc4148ecc00b78798e64aa531db8e4849211ed3faf34bb2c9902b8516c"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Backward/Witnesses.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Backward/Witnesses.lean",
+      "source_sha256": "148ae8dd420cebf7ca09559b1b872f38f76e3b1a6e62b61e935ee333ec07e00c",
+      "ownership": "owned",
+      "initial_sha256": "6a2c8d61454e85ad6a4a5e7a4ba8adde925bc6bf682024b2308ff0089eab1eb2"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Basis/ArtinCoordinates.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Basis/ArtinCoordinates.lean",
+      "source_sha256": "cc51ca6c7b54fe441fa5f79bc0a311c11b3d1daad9be06e7b37ccfdbedf1b190",
+      "ownership": "owned",
+      "initial_sha256": "f7795a539c5182a5a6dd8782381139a02564bb1fed361d9213d49981ed0c2379"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Basis/ArtinMonomials.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Basis/ArtinMonomials.lean",
+      "source_sha256": "28f5cc26ef868544c9e7d4c9932031a6dafd76bf8d8cab37d3cfb22ebbceddc0",
+      "ownership": "owned",
+      "initial_sha256": "7b48a56d0136e20cbdc284e56c9df62cb2d562fb0eb7420b00f33891c551bbba"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Basis/ArtinOperators.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Basis/ArtinOperators.lean",
+      "source_sha256": "6328515a6753b469734edb3463295a419db5099111c896761efeb22adbf70afd",
+      "ownership": "owned",
+      "initial_sha256": "0f7ccee43fd56d5eae64b086395369dbafcdfa89cef851313e97bc1e3eb9caac"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Basis/ArtinSchubert.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Basis/ArtinSchubert.lean",
+      "source_sha256": "c20e3e8e75d38b0b28513854b5c7a478a0222b53b685578ed742091f4f8849b3",
+      "ownership": "owned",
+      "initial_sha256": "1ba4def127489406e139e43e0e0c6ac2e2c6c818440d23e0018690d741e047fc"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Basis/ArtinSpan.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Basis/ArtinSpan.lean",
+      "source_sha256": "cf7dec217c3f6abef4fa03047b5d1ac342be455a62cc8403397c397aff18396e",
+      "ownership": "owned",
+      "initial_sha256": "cf7dec217c3f6abef4fa03047b5d1ac342be455a62cc8403397c397aff18396e"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Basis/DualFamily.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Basis/DualFamily.lean",
+      "source_sha256": "4aea5341aa4d2dca4e5e58d3f8c5a2cc1d03659520090316e59ee1dd3c7301f1",
+      "ownership": "owned",
+      "initial_sha256": "4aea5341aa4d2dca4e5e58d3f8c5a2cc1d03659520090316e59ee1dd3c7301f1"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Basis/Finite.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Basis/Finite.lean",
+      "source_sha256": "9f29357e6e784d906752ceab5ff3e347a61efff7f9ebb1ca1e27aea85f5c5bd0",
+      "ownership": "owned",
+      "initial_sha256": "7ba65f67cecc80d8030245356e3fd77c0f76e298abc085a8aaffb88f9bc69387"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Basis/FiniteIndices.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Basis/FiniteIndices.lean",
+      "source_sha256": "a5be692d96e7d7c6c6dfa158072c82a6f9341a1cd7af24f1af9425452b1eeb89",
+      "ownership": "owned",
+      "initial_sha256": "0df166e0d077e37b36170ac37b2359851cc2d3ea46bb6a43e86a2f3acd7ad04d"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Basis/Global.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Basis/Global.lean",
+      "source_sha256": "b3787b53fb81ac45e6bf040ecc24b2ded75eb0da53f0cb8808dbeb241d538962",
+      "ownership": "owned",
+      "initial_sha256": "65ef97bfa20d771884e11591c32ab28f20667395113bb58ae091b24d30f93d33"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Basis/Lehmer.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Basis/Lehmer.lean",
+      "source_sha256": "a753c9ad309011087fd52c4847222cedbd5c9b95105cb36cd076d3d329d86054",
+      "ownership": "owned",
+      "initial_sha256": "857cfd5b3848cc4d1dc0bed814e56605560b0cac5e8f66439f67334cff96dd29"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Basis/Support.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Basis/Support.lean",
+      "source_sha256": "4dcb465f9c561192c72be5140998b578ebf159fa8ce9f30309df8a4af5944f25",
+      "ownership": "owned",
+      "initial_sha256": "95525c30a58587ca2a97357ab9fa2e065974d362b7fbefcb9c2474eec8466dc6"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Coinvariants/ArtinRelations.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Coinvariants/ArtinRelations.lean",
+      "source_sha256": "75ec0531d3279e20f030dfd1c009519192b1fa81fba6d764f2f9c4aecdf27a53",
+      "ownership": "owned",
+      "initial_sha256": "c3c5e0b4e7c6054cfe7851e7d2260ea310e4d7891392674cde8fd110b65c3a48"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Coinvariants/ArtinRemainder.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Coinvariants/ArtinRemainder.lean",
+      "source_sha256": "5ba0c8645aef218a53acf78a79abefbea41226a629fb5be9404a3819b5a711c3",
+      "ownership": "owned",
+      "initial_sha256": "5d7b4bc18f4047652c51bd647bbe42800530cba1ea58fa4e12f7a212ca753045"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Coinvariants/AscendingRemainder.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Coinvariants/AscendingRemainder.lean",
+      "source_sha256": "389d85f26174787cd2cddb8bf86299a8833f976c224818f90679a1984dc9025f",
+      "ownership": "owned",
+      "initial_sha256": "09ad8ab63b644c16530a3360953b66b7d030d21ec7923ecf2c3cb0497f1c1306"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Coinvariants/CompleteMonic.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Coinvariants/CompleteMonic.lean",
+      "source_sha256": "72c7ae23f3373c8156240a0d1139e3a7b386d3f22576a12931eb8878f4e1e25f",
+      "ownership": "owned",
+      "initial_sha256": "d1a929541039ac5bcd1e521dd15e229d529dd67cb198c0a67705328920140d2f"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Coinvariants/CompleteSymmetric.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Coinvariants/CompleteSymmetric.lean",
+      "source_sha256": "85abf3a762dfc20bc11cdf5e3a8b5145fa01a0bca9a7a5a78e78501e4ac48e74",
+      "ownership": "owned",
+      "initial_sha256": "fbbdfda69b23189ecffda2634fd2b328dc7205a1713539a95e13499ac19104b9"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Coinvariants/CoordinateIdeal.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Coinvariants/CoordinateIdeal.lean",
+      "source_sha256": "5a87a4895141c61423a869116d792ed98ac293b9474d11fb2407ca0d1e0fbfcd",
+      "ownership": "owned",
+      "initial_sha256": "b9cf11e1815350f0bdb50a6aa2d0a2aabd9217e5d3597d80405342db1cfed74a"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Coinvariants/FiniteArtinLift.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Coinvariants/FiniteArtinLift.lean",
+      "source_sha256": "bc0216c1c3b48e5c8b729be905320e579edaa11e6887bccd1fa3cce8d6d46243",
+      "ownership": "owned",
+      "initial_sha256": "50b1b4454a960ed9523ddc51f695adc4106c282db3f35420d05aec2f1b8eb883"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Coinvariants/LongestOperators.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Coinvariants/LongestOperators.lean",
+      "source_sha256": "12b4317ed3ed7a04216f813ff57bf9cd3d05d104a737464e2c6238ebc19b6c42",
+      "ownership": "owned",
+      "initial_sha256": "e68a169116e42530624b58810f9ad74cf384d2968dfbe89b4735188d6232969a"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Coinvariants/LongestProducts.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Coinvariants/LongestProducts.lean",
+      "source_sha256": "5d5ff7cc9bc88462fd661982f0a60361c67a684b20d93c94434dd92feb9ba5c8",
+      "ownership": "owned",
+      "initial_sha256": "3e71fa2b1ca797308660cc615df60e5c1d027c8ef83d76db1f07492af95bbba4"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Coinvariants/QuotientBasis.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Coinvariants/QuotientBasis.lean",
+      "source_sha256": "92890148a7f3734022098689141e724fb1c80cb955f339b1783f935e00f5bc31",
+      "ownership": "owned",
+      "initial_sha256": "4cdd23139b30da73af901e0670711dfedb3346dd7749b0955f71d29a8fafbd49"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Coinvariants/SignedVariables.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Coinvariants/SignedVariables.lean",
+      "source_sha256": "7766ede8eee547fe4dd3d69decd92579d6d52bec6b62b813783457a98296b3b8",
+      "ownership": "owned",
+      "initial_sha256": "02cd573dce3ced88d4b4fbaf13f0a37399e9db9c19d51bc382da37e4464833ff"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Coinvariants/SymmetricFunctionals.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Coinvariants/SymmetricFunctionals.lean",
+      "source_sha256": "d935792d17cec3c8a8d5848e85b09e693e7ac8cac87a0511831d3e92e8e0c489",
+      "ownership": "owned",
+      "initial_sha256": "46388a32d155da5a6941a57d3545639419d05a2915c9a9fa8301a3b5471f2b59"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Coinvariants/SymmetricIdeal.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Coinvariants/SymmetricIdeal.lean",
+      "source_sha256": "6d8e0abbd35b75e8ccd9f7872fba1a44bdf4f35ce41ec9012a563c60ed67e106",
+      "ownership": "owned",
+      "initial_sha256": "6d8e0abbd35b75e8ccd9f7872fba1a44bdf4f35ce41ec9012a563c60ed67e106"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Coinvariants/TriangularRelations.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Coinvariants/TriangularRelations.lean",
+      "source_sha256": "402967d81aa05a8c8bc61bfc9ec6b19de36fee0d158e269e6759480d0a6975d2",
+      "ownership": "owned",
+      "initial_sha256": "312abab09a1410815a8e1e7fd1dd259c00b3909617aec5550e6054843f97370c"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Divided/Basic.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Divided/Basic.lean",
+      "source_sha256": "0e36801db835379a90fb2d50f5a17345735126f7ccaf5aeb1fe3bce6db8d51f0",
+      "ownership": "owned",
+      "initial_sha256": "9f3bca563faa4e0d9cdd96808d35559f3c0e6e82c2b31a0f28204dd3e275a98e"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Divided/Exponents.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Divided/Exponents.lean",
+      "source_sha256": "3ce362b314cd5167d64762d83aba5e481cad4dfc9c5d75588b0944482b6310a6",
+      "ownership": "owned",
+      "initial_sha256": "3ce362b314cd5167d64762d83aba5e481cad4dfc9c5d75588b0944482b6310a6"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Divided/FiniteRelations.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Divided/FiniteRelations.lean",
+      "source_sha256": "2970d70c3755883bc7fbde64e57e7d5cb3b2d9b29245eeb07fd660bb903b4967",
+      "ownership": "owned",
+      "initial_sha256": "57490f49d5b710d5bf6c018d19ab3d05531e3be0c529742f14bd79d3d9ceef88"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Divided/FiniteVariables.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Divided/FiniteVariables.lean",
+      "source_sha256": "19320bcf35273a9e36c6726786846c20ab85ece5cf4cbb3ef6771f6459f11ae8",
+      "ownership": "owned",
+      "initial_sha256": "2646a84740f822619871b0abe6400b3fbf7866e0867ee0bbbe4ae5730de2a4aa"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Divided/FiniteWords.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Divided/FiniteWords.lean",
+      "source_sha256": "5d29ac65b95c73458616176e88518a88bb5f0119cd199fa4eb4f226c9893ae38",
+      "ownership": "owned",
+      "initial_sha256": "803b4f00c6d9fdeb058ecc437639d5c5b112a959c5cd05bb3f9c0b618e210b35"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Divided/Homogeneous.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Divided/Homogeneous.lean",
+      "source_sha256": "94914eeba5a14ad60bb697f5c17aedcc33a818446647e9815325a744779822cf",
+      "ownership": "owned",
+      "initial_sha256": "b876027b9b55116787e2e37f00d70ceb4e39a70acd9a4ee434ddd171c2a4b124"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Divided/Independence.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Divided/Independence.lean",
+      "source_sha256": "e1c919c7eed75f0d5eea3e3d33b316f9b005a458ea160aa2af4a64d2ba15724e",
+      "ownership": "owned",
+      "initial_sha256": "bba56f84070fff7bcc7d636aaf7e0cc2aba2998628d3a959856246256644459b"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Divided/Monomials.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Divided/Monomials.lean",
+      "source_sha256": "5083e684209d73cf549780b45ec2ca3d5654bc1b0cf0df8b8ca9adff89c7336c",
+      "ownership": "owned",
+      "initial_sha256": "45230d1b29aa8340b423c1fca5b7dd087a6c925861d16df71090c2ddb22a557d"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Divided/MonomialStep.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Divided/MonomialStep.lean",
+      "source_sha256": "ed32d1bdcc1905012c1f960dfbb66426dbfddcd330e1744a92502ec316f9daa6",
+      "ownership": "owned",
+      "initial_sha256": "b4db1ce375342d5a85de06b50917cae18796069f006e88fa5afcec25fdeb5f88"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Divided/Multiplication.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Divided/Multiplication.lean",
+      "source_sha256": "d283cdba0a73ce9cdbd0856c407692ab6b81e18adf80f5025226312f566f1589",
+      "ownership": "owned",
+      "initial_sha256": "8af2e62dfca446112ea2775ba6c8b9df0f41d5b74f1792832f00a1d71c9fdbd7"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Divided/Naturality.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Divided/Naturality.lean",
+      "source_sha256": "dcca89e7198ae3d385217f90af9c7db855254824cbd24126ece28d0438e4f6c7",
+      "ownership": "owned",
+      "initial_sha256": "491a9fec8b12990254a21b7642b9ce214e96c98c49f0358812538abcc7c52b60"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Divided/Positive.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Divided/Positive.lean",
+      "source_sha256": "63d39e37fdecb91a59cf8dcdf1a8d82a609eae2b6058d6e3ed70af0b638f99c1",
+      "ownership": "owned",
+      "initial_sha256": "e99911f7bb420ebe4220f9f0b83f5d7096726d6177d6b6fa39d470228ce44a07"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Divided/Relations.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Divided/Relations.lean",
+      "source_sha256": "31772c562c11ddafb68b13933e5e6a8519b3f2c4f4d86e95c5078701ddbfc1fc",
+      "ownership": "owned",
+      "initial_sha256": "d36046df3645f0db12159e92621cc8e9acf27655c232e1242e29c876918b9235"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Divided/Unreduced.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Divided/Unreduced.lean",
+      "source_sha256": "67ac87840338d65951ed501313813293bcfc48c32eac89acee6697daf56c453e",
+      "ownership": "owned",
+      "initial_sha256": "bdf9d0be9f0108cf10a1ac0c6599a9c3e2b00e384e1bc09d0c9406bd5ec71122"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Divided/Words.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Divided/Words.lean",
+      "source_sha256": "e30bfe01cb7a8d29c6f71e7380748e6b3a371dd946b1937cd57815be42c3c6d7",
+      "ownership": "owned",
+      "initial_sha256": "9a38cf70c028ef66c2f0918b0669b6a0f5b09912d3626c290f5927ca160992ff"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/ForMathlib/PositiveDegrees.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/ForMathlib/PositiveDegrees.lean",
+      "source_sha256": "7b3237892de05b0ea9470a27dfa0ead0536b7b80ba00f88d6b0b2978995130ce",
+      "ownership": "owned",
+      "initial_sha256": "7b3237892de05b0ea9470a27dfa0ead0536b7b80ba00f88d6b0b2978995130ce"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/ForMathlib/RootRegular.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/ForMathlib/RootRegular.lean",
+      "source_sha256": "d3b6454cbc53105c9faa0cb5f7a361610aa5f96bfd293f94f6c4e0a8c3979c85",
+      "ownership": "owned",
+      "initial_sha256": "d3b6454cbc53105c9faa0cb5f7a361610aa5f96bfd293f94f6c4e0a8c3979c85"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Main.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Main.lean",
+      "source_sha256": "0846c5d00f37a3a2f43679986db96d2718df96e313473b083d7837fc98387c34",
+      "ownership": "owned",
+      "initial_sha256": "e700891e5430af193cf050ccaec242a11b82a51062514d1cd1a2d880fec086c9"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Products/Constants.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Products/Constants.lean",
+      "source_sha256": "b30acde613683ea1bdd9231a23cf62d7978a43ea9b43928e216b22f96d276af5",
+      "ownership": "owned",
+      "initial_sha256": "a0fddea07336add4072fd7e4e9201edb0248b6d5335f1846227d4790c545f2d4"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Products/Degrees.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Products/Degrees.lean",
+      "source_sha256": "04c96aa1ac56e253c7b2e88f7c359d06ecc736e3f3841b033cab5eaf43b0a37d",
+      "ownership": "owned",
+      "initial_sha256": "5e590f5c664e142541bb2f2e865e7356c71b4732007ccbfe9fea01103bf026b3"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Products/Forward.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Products/Forward.lean",
+      "source_sha256": "c8f1cf3362f53c5470d5d45cc1fb0950b269c86c8a3a16eb9c4bccd9c7a2d8c1",
+      "ownership": "owned",
+      "initial_sha256": "50707ce2ca86b9cca38427eff25c00076652bd44654f696b98380c55d0259cda"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Products/Naturality.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Products/Naturality.lean",
+      "source_sha256": "e759012c336dfbed1d45e393c25a24efb93d799305a03ebff5b3f7e8e831eefb",
+      "ownership": "owned",
+      "initial_sha256": "a19b50f4b4b6ab049673f4542b6ad7c9d0818d39e8fc77c0417520501b34506a"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Products/RecordBound.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Products/RecordBound.lean",
+      "source_sha256": "fd5f2bce913a6d7c84b9457ff0fff9689ca5c1eb0d73e5bef474fce393d48731",
+      "ownership": "owned",
+      "initial_sha256": "e1b75b75fde8d2a6edec1fe818a7ff740dd0c752903d80856bc4614431117ad5"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Products/RecordFactors.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Products/RecordFactors.lean",
+      "source_sha256": "3de3ba3b635094f4c45feb177f0216287e524e2de33c6d1b4098221a107bd88c",
+      "ownership": "owned",
+      "initial_sha256": "b3b3a4fd06572d977fc70c4ad0b5b509ba4e0559e34c8930249c70c85b4b0cb6"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Stability/Ambient.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Stability/Ambient.lean",
+      "source_sha256": "a445777dc4429b9c9a917fbc79dc9bfc67a81dcfd9a4978d0cb1610c62b283df",
+      "ownership": "owned",
+      "initial_sha256": "f1e128a025d6379185a2ff9e16ee6814a62f083a266376333114153e079aa44b"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Stability/Construction.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Stability/Construction.lean",
+      "source_sha256": "cdd21be19a828c035245cbf0ca6922756c3bd180a8d19195d18e63917ea8415d",
+      "ownership": "owned",
+      "initial_sha256": "1946e2d482f3cbf7ed6ef6ff6123c552ca3e27b85174bf01e7aed3fec65bf557"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Stability/Cycle.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Stability/Cycle.lean",
+      "source_sha256": "7cd8fc304c9014b5b17961c939d405e0fbbe421b80a9fc0ec3af9d5d1bcee86d",
+      "ownership": "owned",
+      "initial_sha256": "1ab63c76d10b2c1eda8b14777e71e69348a96bca34738aaeefff39c0cc4b4ef9"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Stability/Divided.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Stability/Divided.lean",
+      "source_sha256": "2eb5d29bba96c231f0e9be8468363e8710d897ebcfc1975f63c561423cade2ff",
+      "ownership": "owned",
+      "initial_sha256": "09d3fbfc602eab86d822bb0c99c17d3f8c2f45ce07d0b621b3fc812b2a1417f6"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Stability/Duality.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Stability/Duality.lean",
+      "source_sha256": "b7937d5cacf31841a72f946d4744fe5ea244eaa4d4cbdf73507c31110e88c533",
+      "ownership": "owned",
+      "initial_sha256": "dd5a699604bbf509edf6c3efaef0a31c51047f8ad6b0735318ebafd15258d105"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Stability/Extraction.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Stability/Extraction.lean",
+      "source_sha256": "ed7f966d7ed9a87e74c402ef921d0cf0a138e3d4e2eaee808ae41f7b76c0fd8e",
+      "ownership": "owned",
+      "initial_sha256": "d2d07daedd59aed57d6bf242c6c0785f66065df7eef349e920bdebc1a9684480"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Stability/ForwardAttainment.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Stability/ForwardAttainment.lean",
+      "source_sha256": "b80b51989792d2d72b1507a21860a5c55c2c5fd6e4f35782fd52df9941ac3e17",
+      "ownership": "owned",
+      "initial_sha256": "9fb46b2a5cba40bb4fea5794261056ae73e65d0afba82e215ed99b6254c4ff19"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Stability/Homogeneous.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Stability/Homogeneous.lean",
+      "source_sha256": "0d9e199268da95c5d0e9d77c42e6e0a8b90edba074a3b66c813ace3f7fe4290c",
+      "ownership": "owned",
+      "initial_sha256": "b221149c36dd99658f7eebe04fad909ca0df6af7b4754424e3a112428f6b5dd4"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Stability/InitialShift.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Stability/InitialShift.lean",
+      "source_sha256": "b251ea59b81a2e0d364a75b8ebb790812ee800bce96e42a7ae2cca72e137afbd",
+      "ownership": "owned",
+      "initial_sha256": "b0dd80b0880d1bbcf4e4775e70a62ff3a9ec6532cc84983d0c12e11efdb6e190"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Stability/LinearExtraction.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Stability/LinearExtraction.lean",
+      "source_sha256": "ad9afa4c3679d388310e1d924b3a3e892791a76452647ad34a6e62e356b7137a",
+      "ownership": "owned",
+      "initial_sha256": "0624ed38c2406859f9946fa1df14276b166e42c598b342ba0f60a8cd9c7504b5"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Stability/LinearOperators.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Stability/LinearOperators.lean",
+      "source_sha256": "f048a3a055c45c48b595e3c3b5a2181eaf78fbad93085dfa0536c3fc7a363f1a",
+      "ownership": "owned",
+      "initial_sha256": "36eef76c8395a6ba8d78f4eeb49efb96d5ac6e52a7955412a1ccc9b00634caa1"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Stability/MonkCoefficients.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Stability/MonkCoefficients.lean",
+      "source_sha256": "33327d930370f9cac94032d894fd10c5049599d7e8803f92d2235b3a72ddd53a",
+      "ownership": "owned",
+      "initial_sha256": "834866724c187594af47262c9900a1464b9ad005691399d35f70317febfce4f3"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Stability/Positive.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Stability/Positive.lean",
+      "source_sha256": "f108beba02e56cf1a61d402cf9b7a5b15329e21a41b201d670633fd9e9a87740",
+      "ownership": "owned",
+      "initial_sha256": "92da0ace0235ac960b44a351967107679fd661999df6ca41d289e8e58fc66874"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Stability/Recurrence/SuffixDegrees.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Stability/Recurrence/SuffixDegrees.lean",
+      "source_sha256": "a43a65d0e5dadd02d950a2190ffa97c37f11dc670e1b3b03cbec2ebecc3e3b0f",
+      "ownership": "owned",
+      "initial_sha256": "f8d958844c09dd0892747fa26c61fc6c171a6f9a487f49406f5d4ca3fa1f329d"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Stability/Recurrence/Transition.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Stability/Recurrence/Transition.lean",
+      "source_sha256": "30954c4d1093478f3e75cf5fd1bfd78e7cb05d1a664fd3d4cfe793ac202563e8",
+      "ownership": "owned",
+      "initial_sha256": "5e010a631dc0c431eeffa2492cdbeaae578011f3a00dab2aa7cab4d639d68fa3"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Stability/Recurrence/TransitionTerms.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Stability/Recurrence/TransitionTerms.lean",
+      "source_sha256": "a1c634a406c90cb53cfc54bd30c69312edec5eb34f83dded5751e0cbbc3f5f17",
+      "ownership": "owned",
+      "initial_sha256": "f3010be7be8695992d5daa53c46848df23ceb79c6bee0af47e0b4f02234564cf"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Stability/RightShift.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Stability/RightShift.lean",
+      "source_sha256": "5b07f03328847e10a2682a1e45f9d54ce172b148be506ce8046dbc890b923714",
+      "ownership": "owned",
+      "initial_sha256": "e17eda7493c85aabeb0fa50f6f4cd6397666efb69d55af0a458fc744a78c6c87"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Stability/RightShiftIterate.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Stability/RightShiftIterate.lean",
+      "source_sha256": "de72bd938491d183c569e327f6dd4ff2ceb5de08417519bb7e228c91f77b5af1",
+      "ownership": "owned",
+      "initial_sha256": "250c810ddb7fbd2221e67bb1d6df2d33e2c978aa7b1fba05b33631787a3b8167"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Stability/ShiftConstants.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Stability/ShiftConstants.lean",
+      "source_sha256": "35d25779aba289cd3782162066588b6d442603efc2a651e0991c194c22af7c22",
+      "ownership": "owned",
+      "initial_sha256": "863e894d70fe4d20d123db1df13a166b5877664b7b47f52ba39dc5dc5ec2dba0"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Stability/ShiftForward.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Stability/ShiftForward.lean",
+      "source_sha256": "564ff53d7b73bb83ea9a5670eb4ca941fb26946541ef19d13254bd342c680482",
+      "ownership": "owned",
+      "initial_sha256": "2996322e3c92aae857d2f2be31b155d1d3eb4ff6cfc28aa323d1f4f7069ea1ee"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Stability/ShiftRelation.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Stability/ShiftRelation.lean",
+      "source_sha256": "720e8ff8283c78ee5065129a5e466f6c99cf86e943020ceb801768bfd6c4161f",
+      "ownership": "owned",
+      "initial_sha256": "780ffb1c348c343e4b898d0906cc42128b3fb91278889eaf0c170605f1b37cfd"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Stability/ShiftSuffix.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Stability/ShiftSuffix.lean",
+      "source_sha256": "993af6cefd7f8067cdc2ab8cc26e6f46d6329d458a9f2990cee7d180475e9027",
+      "ownership": "owned",
+      "initial_sha256": "4736192b5f0c5b261c31fd39130fa5344a9e69fb2fe08f939166389baf89e199"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Stability/SignedLongest.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Stability/SignedLongest.lean",
+      "source_sha256": "253900d4776591e0b074d22ce65db6030c26be5c1d637e8ee504a52fb4f01825",
+      "ownership": "owned",
+      "initial_sha256": "059c3361138c50e50a9f4c9342f5907a26bdc238c660fa17078529caadf6416f"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Stability/Simple.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Stability/Simple.lean",
+      "source_sha256": "0275d3b4c60d03ddc7e9b21ef0d1cc6a038b1cd3283f67e5c74230cb1291be99",
+      "ownership": "owned",
+      "initial_sha256": "456a097a59c2a825dad368ab4aab0849bc14ba9a726d9db50aab900b8ab3e925"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/SchubertPolynomials/Stability/Staircase.lean",
+      "target": "SchubertSandwich/SchubertPolynomials/Stability/Staircase.lean",
+      "source_sha256": "3b82d5d836c7ababaf6dc662e533c0c1ed66b0358398e30abc92adcf797127c0",
+      "ownership": "owned",
+      "initial_sha256": "0436fe12cd9866d56f7c4dc8523cda649a4e6cb678b73c237e687b856072197d"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/TypeA/Permutations/AdjacentLength.lean",
+      "target": "SchubertSandwich/FlagVarieties/TypeA/Permutations/AdjacentLength.lean",
+      "source_sha256": "eae208798e4df5df61be48f861e034be4fb430414ac222dc59d071a6fe9958c2",
+      "ownership": "owned",
+      "initial_sha256": "8bad0d96e4c3a96c1e4206d079acb5413fcf4776fbbad82e017ca1b7c3a14ee0"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/TypeA/Permutations/AdjacentTranspositions.lean",
+      "target": "SchubertSandwich/FlagVarieties/TypeA/Permutations/AdjacentTranspositions.lean",
+      "source_sha256": "64196fac4b83e11b7e0e77ebefedec74b88b22abd28114ae510d756a6fc030f3",
+      "ownership": "owned",
+      "initial_sha256": "5cd98b9174efff6cb0742f45c0acb3bb66677b6b732ce7b1a0e8395db147de68"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/TypeA/Permutations/Basic.lean",
+      "target": "SchubertSandwich/FlagVarieties/TypeA/Permutations/Basic.lean",
+      "source_sha256": "125c58975921865d319d6dfb9aa0d85f592112c06d917e4de7c83aaedf50f0da",
+      "ownership": "owned",
+      "initial_sha256": "4aead2b23ddbebc4c35c794b9dc85c42427c5752d43861f86b75bf881979f831"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/TypeA/Permutations/Bruhat.lean",
+      "target": "SchubertSandwich/FlagVarieties/TypeA/Permutations/Bruhat.lean",
+      "source_sha256": "25c215a6479cfef46d17439b8f10231298336ed1a5a128bddb45532aeed9fbde",
+      "ownership": "owned",
+      "initial_sha256": "e301b06518691ab6273157cc5ca866019d48b75fa5464a52c99393e32885f766"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/TypeA/Permutations/BruhatCovers.lean",
+      "target": "SchubertSandwich/FlagVarieties/TypeA/Permutations/BruhatCovers.lean",
+      "source_sha256": "8e00f4d5b69a38644122181115066bdafb6cd175c8741d684fc72a2e19fcddd6",
+      "ownership": "owned",
+      "initial_sha256": "759c8156fb5f7c512d5d01cbdbe99f8ac921a062d8e2827563c39f371aa58cd1"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/TypeA/Permutations/EssentialBigrassmannian.lean",
+      "target": "SchubertSandwich/FlagVarieties/TypeA/Permutations/EssentialBigrassmannian.lean",
+      "source_sha256": "c8c778152c97b4606b58918be0b08c7d4939212ca16b049550af63bf67d89bee",
+      "ownership": "owned",
+      "initial_sha256": "4747299ec28e83ceaca08af39c362c4b4f0f57472929297c2a92f457c42a8e06"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/TypeA/Permutations/EssentialSet.lean",
+      "target": "SchubertSandwich/FlagVarieties/TypeA/Permutations/EssentialSet.lean",
+      "source_sha256": "230f2433dc1a3e94b0b01bd6fb9f34fb423338c0d7116040185192b21fd2233f",
+      "ownership": "owned",
+      "initial_sha256": "918dc6b9f45359da1ad7bbca2ff4cdba0818a5a205ea850584b2212efcd71c94"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/TypeA/Permutations/RotheDiagram.lean",
+      "target": "SchubertSandwich/FlagVarieties/TypeA/Permutations/RotheDiagram.lean",
+      "source_sha256": "e41d773ff7c6eaa5d24dbe4e9c0dc343992e7eeabb18e55874d910e0e06d423a",
+      "ownership": "owned",
+      "initial_sha256": "1db68337540e7291738939c203e44e8647021f72823a73afe99ed0054c77e694"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/TypeA/Polynomials/DividedDifferenceRelations.lean",
+      "target": "SchubertSandwich/FlagVarieties/TypeA/Polynomials/DividedDifferenceRelations.lean",
+      "source_sha256": "79ad24df25271f24c8b48ae2f99a902fa802974e212fa5b336d82998e19b8f55",
+      "ownership": "owned",
+      "initial_sha256": "291b41b2a007a3a81063698ef6b75a114469ae4920071b76f9ffce15ec94e22e"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/TypeA/Polynomials/DividedDifferences.lean",
+      "target": "SchubertSandwich/FlagVarieties/TypeA/Polynomials/DividedDifferences.lean",
+      "source_sha256": "01d4bc56be8eb8c5c6c427a40908388c612035d15f989c58c7c705094d7fe244",
+      "ownership": "owned",
+      "initial_sha256": "4f3991f9c639bc612b73a52b75593d64eb0594a5b7fddae92c2f9a566cac6377"
+    },
+    {
+      "source": "upstream/SchubertForwardStability/TypeA/Polynomials/PolynomialRing.lean",
+      "target": "SchubertSandwich/FlagVarieties/TypeA/Polynomials/PolynomialRing.lean",
+      "source_sha256": "36c89d629c25131f97c77ebbc3290551ec0bf5c96f2307b809c3164a2e87e91c",
+      "ownership": "owned",
+      "initial_sha256": "36c89d629c25131f97c77ebbc3290551ec0bf5c96f2307b809c3164a2e87e91c"
+    }
+  ]
+}

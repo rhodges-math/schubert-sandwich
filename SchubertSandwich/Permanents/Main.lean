@@ -1,0 +1,35 @@
+import SchubertSandwich.Permanents.IntervalSpec
+import SchubertSandwich.Permanents.PermanentMembership
+import SchubertSandwich.Permanents.MatrixCNFCode
+import SchubertSandwich.Permanents.SharpPThreeCNF
+import SchubertSandwich.Permanents.OddThreeCNF
+import SchubertSandwich.Permanents.ThreeCNFSpec
+import SchubertSandwich.Permanents.ExactlyOneCNFCode
+import SchubertSandwich.Permanents.ConstraintMultigraphExample
+import SchubertSandwich.Permanents.ConstraintMultigraphExampleSpec
+import SchubertSandwich.Permanents.NestedBlockCountProduct
+import SchubertSandwich.Permanents.AllocationDeadlineBlocksArithmetic
+import SchubertSandwich.Permanents.OrientationAllocationRead
+import SchubertSandwich.Permanents.OrientationSpec
+import SchubertSandwich.Permanents.AllocationGraphCode
+import SchubertSandwich.Permanents.OrientationRecordSpec
+import SchubertSandwich.Permanents.AllocationMatrix
+import SchubertSandwich.Permanents.SATAllocation
+import SchubertSandwich.Permanents.AllocationIntervalReduction
+import SchubertSandwich.Permanents.BipartiteIntervalReduction
+import SchubertSandwich.Permanents.OrientationIntervalSize
+import SchubertSandwich.Permanents.SignBalancedAddresses
+import SchubertSandwich.Permanents.PermanentParityFP
+import SchubertSandwich.Permanents.BoundedCNFExtension
+import SchubertSandwich.Permanents.ValiantFormulaFieldsRead
+import SchubertSandwich.Permanents.ValiantHardness
+import SchubertSandwich.Permanents.SignedPermanentMetric
+import SchubertSandwich.Permanents.CountingCookLevinReduction
+import SchubertSandwich.Permanents.CircuitCookLevinReduction
+
+/-! # Permanent counts and metric reductions
+
+The library counts finite permutation matchings and constructs interval queries. Signed
+permanents are recovered from one unsigned residue; the parsimonious Cook–Levin construction
+gives metric counting completeness of the zero-one permanent.
+-/

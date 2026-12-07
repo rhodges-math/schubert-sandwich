@@ -1,0 +1,45 @@
+{
+ "success": true,
+ "verified_utc": "2026-12-07T07:21:54.918378+00:00",
+ "lean_toolchain": "leanprover/lean4:v4.35.0-rc3",
+ "mathlib_rev": "b2bf051988bf69448bce88722cc09a05fea31662",
+ "tauceti_rev": "48fe7a5f9ba49e3b1c11a72f54f665abc128b36a",
+ "entry": "SchubertSandwich.Paper.Audit",
+ "local_modules": 4302,
+ "vendored_complexitylib_modules": 229,
+ "source_lines": 421999,
+ "build_method": "python build.py --jobs 6: lake build of the imported Tau Ceti modules and of the vendored complexitylib library, then all local sources compiled with lake env lean and dependency-sensitive source fingerprints",
+ "lake_phase_seconds": 9.2,
+ "build_seconds": 18799.85,
+ "copied_local_olean_files": 0,
+ "public_dependencies": "Pinned public Lake dependencies (lake-manifest.json): .lake/packages is a directory junction to the .lake/packages of a development project, which holds the same revisions, with Mathlib objects from the public Mathlib build cache. No compiled local module was reused.",
+ "origin_kinds": {
+  "unchanged": 4302
+ },
+ "nonfatal_compiler_warnings": 0,
+ "endpoint_audit": {
+  "declarations": 824,
+  "axiom_free": 15,
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "environment_axiom_audit": {
+  "local_declarations": 55099,
+  "theorems": 40067,
+  "definitions": 13999,
+  "axioms_declared": [],
+  "reachable_axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "linters": {
+  "command": "#lint in SchubertSandwich (Batteries default linters)",
+  "declarations": 29157,
+  "errors": 0
+ }
+}

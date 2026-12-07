@@ -1,0 +1,22 @@
+import SchubertSandwich.RealAlgebraicSets.ArithmeticGates
+import SchubertSandwich.RealAlgebraicSets.ComponentUnions
+import SchubertSandwich.RealAlgebraicSets.IntervalSpacing
+import SchubertSandwich.RealAlgebraicSets.PolynomialSteps
+import SchubertSandwich.RealAlgebraicSets.RoadmapProof.Main
+import SchubertSandwich.RealAlgebraicSets.CoordinateVariation
+import SchubertSandwich.RealAlgebraicSets.NormalizedPolynomialLift
+import SchubertSandwich.RealAlgebraicSets.PiecewiseVariation
+import SchubertSandwich.RealAlgebraicSets.PathBoundGrowth
+import SchubertSandwich.RealAlgebraicSets.PathsInCoordinateBoxes
+import SchubertSandwich.RealAlgebraicSets.ProjectionUnionWidth
+import SchubertSandwich.RealAlgebraicSets.QuarticComponents
+import SchubertSandwich.RealAlgebraicSets.Elimination.QuantitativeElimination
+import SchubertSandwich.RealAlgebraicSets.ComponentImages
+import SchubertSandwich.RealAlgebraicSets.MilnorEuclidean
+import SchubertSandwich.RealAlgebraicSets.RescaledSlack
+
+/-! # Real algebraic sets
+
+The degree bound controls connected components of real algebraic sets and
+their projections, including arithmetic-gate and weak-inequality constraints.
+-/

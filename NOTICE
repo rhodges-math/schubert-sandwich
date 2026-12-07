@@ -1,0 +1,13 @@
+schubert-sandwich: Lean verification of A Schubert Sandwich: #P-Hardness and Conditional Completeness
+Copyright 2026 Reuven Hodges
+
+This formalization accompanies R. Hodges and H. Yin, *A Schubert Sandwich: #P-Hardness and
+Conditional Completeness* (arXiv:2612.11453). If you use or adapt this code, please cite this
+repository.
+
+The 229 files under vendor/complexitylib/Complexitylib/ are unchanged sources of complexitylib
+(SamuelSchlesinger/complexitylib), under the Apache License 2.0, and keep their copyright notices.
+Mathlib, Tau Ceti and their dependencies are downloaded by Lake at pinned revisions and keep their
+own licenses.
+
+See THIRD_PARTY_NOTICES.md.

@@ -1,0 +1,72 @@
+import SchubertSandwich.Paper.AnalyticBounds
+import SchubertSandwich.Paper.CoefficientCap
+import SchubertSandwich.Paper.Pointwise
+import SchubertSandwich.Paper.PointwiseSpec
+import SchubertSandwich.Paper.RationalTargetWitness
+import SchubertSandwich.Paper.RationalTargetEncoding
+import SchubertSandwich.Paper.CubeGeometry
+import SchubertSandwich.Paper.DyadicCubeGeometrySpec
+import SchubertSandwich.Paper.DyadicSubdivision
+import SchubertSandwich.Paper.AffineApproximation
+import SchubertSandwich.Paper.RetainedCubes
+import SchubertSandwich.Paper.SlabNormalSpec
+import SchubertSandwich.Paper.SlabRowBound
+import SchubertSandwich.Paper.SamplingGrids
+import SchubertSandwich.Paper.MeshChoiceSpec
+import SchubertSandwich.Paper.CertifiedCubes
+import SchubertSandwich.Paper.PermutationCodes
+import SchubertSandwich.Paper.SchubertInputTypes
+import SchubertSandwich.Paper.SchubertOddPieri
+import SchubertSandwich.Paper.SATParityReduction
+import SchubertSandwich.Paper.PieriConstructionSpec
+import SchubertSandwich.Paper.PieriChainSpec
+import SchubertSandwich.Paper.PieriTripleSpec
+import SchubertSandwich.Paper.PieriReverseTail
+import SchubertSandwich.Paper.IntervalEndpointWord
+import SchubertSandwich.Paper.OuterMembership
+import SchubertSandwich.Paper.RawEventSemantics
+import SchubertSandwich.Paper.BitSampling
+import SchubertSandwich.Paper.BinaryPredicates
+import SchubertSandwich.Paper.AlgorithmBounds
+import SchubertSandwich.Paper.Sandwich
+import SchubertSandwich.Paper.CountingConsequences
+import SchubertSandwich.Paper.OracleCounting
+import SchubertSandwich.Paper.CompressionSpec
+import SchubertSandwich.Paper.DyadicSlabTableCorrect
+import SchubertSandwich.Paper.DecoderRangeSpec
+import SchubertSandwich.Paper.ThresholdNP
+import SchubertSandwich.Paper.EffectiveAnalyticBounds
+import SchubertSandwich.Paper.ExactCountingHardness
+import SchubertSandwich.Paper.ConditionalRankExtension
+import SchubertSandwich.Paper.ConditionalExceptionalSpec
+import SchubertSandwich.Paper.ConditionalExceptionalMinimum
+import SchubertSandwich.Paper.ConditionalGeometryPolarChart
+import SchubertSandwich.AlgebraicAlgorithms.Renegar.Uniformity
+import SchubertSandwich.Paper.ConditionalTargetSelection
+import SchubertSandwich.Paper.ConditionalTargetEndpoint
+import SchubertSandwich.Paper.ConditionalTargetChartCircuits
+import SchubertSandwich.Paper.ConditionalTargetRounding
+import SchubertSandwich.Paper.ConditionalTargetShells
+import SchubertSandwich.Paper.ConditionalTargetWitnessCount
+import SchubertSandwich.Paper.DiscrepancySlabSpecs
+import SchubertSandwich.AlgebraicAlgorithms.Main
+import SchubertSandwich.Paper.ConditionalBox.BoxIntervalTheorem
+import SchubertSandwich.Paper.ConditionalBox.ChartFormulas
+import SchubertSandwich.Paper.ConditionalBox.ComponentLengthEstimates
+import SchubertSandwich.Paper.ConditionalBox.SlabConstraintFormula
+import SchubertSandwich.Paper.TargetPrefix.GapWidth
+import SchubertSandwich.Paper.ConditionalCountingTheorem
+import SchubertSandwich.Paper.ConditionalTargetIndexedRoots
+import SchubertSandwich.Paper.ConditionalEndpointCoefficients
+import SchubertSandwich.Paper.ConditionalEndpointEliminationBounds
+import SchubertSandwich.Paper.ConditionalTableEntryCode
+import SchubertSandwich.Paper.ConditionalTableRounding
+import SchubertSandwich.Paper.TargetPrefix.ComponentRounding
+import SchubertSandwich.Paper.TargetPrefix.SlabSelection
+
+/-! # The complete Schubert sandwich argument
+
+Geometric counts, analytic and algebraic bounds, certified cubes, finite binary averages
+and the uniform deterministic polynomial-time lower and upper predicates. The exact counting
+reductions use interval allocations and single-cycle Pieri inputs.
+-/
