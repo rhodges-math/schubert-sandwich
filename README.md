@@ -542,24 +542,15 @@ These declarations are in `Sandwich`, `RelativizedClasses`, `Permanents` and
 
 ### Every other statement
 
-Every other statement of the paper is formalized as well, except five
-background statements: the definitions of Sections 1 to 6, among them the input encoding, the
-classes $\\#\mathrm{P}$, $\mathrm{GapP}$, $\oplus\mathrm{P}$ and
-$\mathrm{BP}\cdot\\#\mathrm{P}$, the reductions, the Schubert evaluation map,
-the target coordinates, the cube predicates and the oracle machines of
-Section 6.3; the lemmas, propositions and corollaries of Sections 2 to 6; the
-displayed equations their proofs use; the claims made in the paper's prose;
-and the results it cites, among them the transversality of generic translates
-(the paper's use of Kleiman's theorem), the Haar-nullity of non-general unitary
-pairs (Serre), the covering of Schubert varieties by Bott–Samelson images
-(Anderson and Fulton), Springer's multiplication rule, the evaluation of sine
-and cosine to $b$ bits (Brent and Zimmermann), Monk's rule, Macdonald's
-block-sum formula, the two-box column Pieri rule (Sottile), the reduction of
-the permanent to $3$-CNF (Welsh), Valiant's theorem, the parsimonious
-Cook–Levin theorem, the construction of Chen, Hirahara, Li and Ren, Milnor's
-bound, the quadratic encoding of arithmetic, Renegar's
-quantifier elimination, Neff's root approximation, and Borodin's evaluation of
-circuits in small space.
+Every other statement of the paper is formalized as well, with five exceptions described
+below. The formalized statements comprise:
+
+- the definitions of Sections 1 to 6, among them the input encoding, the classes $\\#\mathrm{P}$, $\mathrm{GapP}$, $\oplus\mathrm{P}$ and $\mathrm{BP}\cdot\\#\mathrm{P}$, the reductions, the Schubert evaluation map, the target coordinates, the cube predicates and the oracle machines of Section 6.3;
+- the lemmas, propositions and corollaries of Sections 2 to 6;
+- the displayed equations their proofs use;
+- the claims made in the paper's prose;
+- the results it cites, among them the transversality of generic translates (the paper's use of Kleiman's theorem), the Haar-nullity of non-general unitary pairs (Serre), the covering of Schubert varieties by Bott–Samelson images (Anderson and Fulton), Springer's multiplication rule, the evaluation of sine and cosine to $b$ bits (Brent and Zimmermann), Monk's rule, Macdonald's block-sum formula, the two-box column Pieri rule (Sottile), the reduction of the permanent to $3$-CNF (Welsh), Valiant's theorem, the parsimonious Cook–Levin theorem, the construction of Chen, Hirahara, Li and Ren, Milnor's bound, the quadratic encoding of arithmetic, Renegar's quantifier elimination, Neff's root approximation, and Borodin's evaluation of circuits in small space.
+
 [docs/STATEMENTS.md](docs/STATEMENTS.md) lists each statement, in the order of
 the paper, with its Lean declarations and a short note where the Lean
 statement or proof differs from the paper.

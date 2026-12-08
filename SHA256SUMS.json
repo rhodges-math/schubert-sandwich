@@ -16,7 +16,7 @@
  "provenance/LOCAL_MODULES.json": "0170fa7677326721c3f0c487c9a420a83b8e104fd3c295e79e78c1b6a6de0d72",
  "provenance/PACKAGE_NOTES.md": "046d6e28705883eadde9006fcabca17f55236f2f0c8a5d30c53885d392577d21",
  "provenance/SOURCE_COMMIT.json": "a455c9e1ed3966c0e46fcdc8c78ad67ad93c4182a73ea66f018509595703c430",
- "README.md": "1cca6a1ad090b151e2898139d516cb15fc311821aa966b8909b2afe26b4243dd",
+ "README.md": "9ad63848badfcf5b14c369aaa9743684ae5f3d04b9d57020439a423aa49b94ba",
  "SchubertSandwich/AlgebraicAlgorithms/Algebra/Arithmetic/DeterminantQueryOverReals.lean": "8b9a891370064e26fb2abb9bb8509a63852faf3ef5e7ec6baf3c5f96593e3bc7",
  "SchubertSandwich/AlgebraicAlgorithms/Algebra/Arithmetic/DeterminantSturm.lean": "bf060eb963e80010655e9bab39b03a9a3397169962f51011cc41941fa7542078",
  "SchubertSandwich/AlgebraicAlgorithms/Algebra/Arithmetic/DeterminantTarskiQuery.lean": "4d5bcb1d0a1fa60bfbbeb45640d596e1312f5a85829fd05174714029badaad73",
