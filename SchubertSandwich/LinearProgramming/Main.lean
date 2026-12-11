@@ -16,6 +16,7 @@ import SchubertSandwich.LinearProgramming.Matrix.SlabBoxFP
 import SchubertSandwich.LinearProgramming.Matrix.RowReductionBounds
 import SchubertSandwich.LinearProgramming.Matrix.RowReductionNumerators
 import SchubertSandwich.LinearProgramming.Matrix.RowReductionScaleFP
+import SchubertSandwich.LinearProgramming.Matrix.SylvesterCriterion
 
 /-! # LinearProgramming
 

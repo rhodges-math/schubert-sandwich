@@ -12627,7 +12627,7 @@
   "module": "SchubertSandwich.LinearProgramming.Main",
   "path": "SchubertSandwich/LinearProgramming/Main.lean",
   "origin_kind": "unchanged",
-  "sha256": "2630d67b37ac405ec1cf62805b5142ec92e85c6ca8e054ce2ecc264c9d2f989d"
+  "sha256": "5085f0e47f712cf604e2e8f6f721a637cfe9188ab013885f318c76b3a73968a4"
  },
  {
   "module": "SchubertSandwich.LinearProgramming.Matrix.Bareiss",
@@ -12786,6 +12786,12 @@
   "sha256": "6633ec8d83b0a153ac3d45460cba458f08c43906bde93974c523d230e5bb1c42"
  },
  {
+  "module": "SchubertSandwich.LinearProgramming.Matrix.SylvesterCriterion",
+  "path": "SchubertSandwich/LinearProgramming/Matrix/SylvesterCriterion.lean",
+  "origin_kind": "unchanged",
+  "sha256": "a241af560accadc1541db2ac4a8135cdf1047b36444ff733068faab1500338c5"
+ },
+ {
   "module": "SchubertSandwich.LinearProgramming.Vectors.Blocks",
   "path": "SchubertSandwich/LinearProgramming/Vectors/Blocks.lean",
   "origin_kind": "unchanged",
@@ -12885,7 +12891,7 @@
   "module": "SchubertSandwich.Paper.Audit",
   "path": "SchubertSandwich/Paper/Audit.lean",
   "origin_kind": "unchanged",
-  "sha256": "ae2f282d449f9829308003f1fde1ee3cd09fa86de99f47768c58e719bb61adde"
+  "sha256": "f41a46c8b1d54c085fe78cc1702ee6edfb2eb641c35563b4e5c917b4d1371deb"
  },
  {
   "module": "SchubertSandwich.Paper.BinaryPointwise",
@@ -13485,7 +13491,7 @@
   "module": "SchubertSandwich.Paper.ConditionalCountingTheorem",
   "path": "SchubertSandwich/Paper/ConditionalCountingTheorem.lean",
   "origin_kind": "unchanged",
-  "sha256": "3c858f2fc387b411f85a003c5e07d578e8762ff42a29edb470c0f7a8c9b89c0e"
+  "sha256": "ff7ed020afae6572bb2e67aef4965a5dbd299642f950e1b3ef28175f2f3b0796"
  },
  {
   "module": "SchubertSandwich.Paper.ConditionalDecoder.AdmissibleSlabFormula",
@@ -16900,6 +16906,84 @@
   "path": "SchubertSandwich/Paper/SeedMapCircuit.lean",
   "origin_kind": "unchanged",
   "sha256": "7209bdd8607903e590f6719141066a0796032b1c3ab9aa48b23aa4a2a4490a57"
+ },
+ {
+  "module": "SchubertSandwich.Paper.ShnpCertificateCheck",
+  "path": "SchubertSandwich/Paper/ShnpCertificateCheck.lean",
+  "origin_kind": "unchanged",
+  "sha256": "5bbc7261f2a62283c02988a6637f4d8f9faaf10d30f242c06a666fc400f8d9ef"
+ },
+ {
+  "module": "SchubertSandwich.Paper.ShnpCertificateComplete",
+  "path": "SchubertSandwich/Paper/ShnpCertificateComplete.lean",
+  "origin_kind": "unchanged",
+  "sha256": "9a5a220858218747647f50c46e7888f20b9db3a8ec01b20af72eb49db8a200ae"
+ },
+ {
+  "module": "SchubertSandwich.Paper.ShnpCertificateSound",
+  "path": "SchubertSandwich/Paper/ShnpCertificateSound.lean",
+  "origin_kind": "unchanged",
+  "sha256": "e07b72d5088a2e54c500592c436ca71e6856285557692a0b566e2f3cbd346018"
+ },
+ {
+  "module": "SchubertSandwich.Paper.ShnpCertifier",
+  "path": "SchubertSandwich/Paper/ShnpCertifier.lean",
+  "origin_kind": "unchanged",
+  "sha256": "37842ea234a7f92317efa69c0e05d857950d69ca75f1088f84cca03525237db2"
+ },
+ {
+  "module": "SchubertSandwich.Paper.ShnpCertifierCore",
+  "path": "SchubertSandwich/Paper/ShnpCertifierCore.lean",
+  "origin_kind": "unchanged",
+  "sha256": "a58a0c5b7ffd472bf8b4b6c1111e2abcd00b79fe2db00ef95240d1a359773c24"
+ },
+ {
+  "module": "SchubertSandwich.Paper.ShnpCheckAccepts",
+  "path": "SchubertSandwich/Paper/ShnpCheckAccepts.lean",
+  "origin_kind": "unchanged",
+  "sha256": "5bcaaae3e570f2acf6a65bc9d4dbe65ee0b3e710000487ca25f3e7d16c9a2e08"
+ },
+ {
+  "module": "SchubertSandwich.Paper.ShnpCheckParameters",
+  "path": "SchubertSandwich/Paper/ShnpCheckParameters.lean",
+  "origin_kind": "unchanged",
+  "sha256": "bbff05d91d251053216a566924365046cb2410bac2aab917144a50efdbef5cf5"
+ },
+ {
+  "module": "SchubertSandwich.Paper.ShnpCheckSemantics",
+  "path": "SchubertSandwich/Paper/ShnpCheckSemantics.lean",
+  "origin_kind": "unchanged",
+  "sha256": "03b2157fa6f5bfd3dbc6f546a7a4a28248c848609d66f759e315bddb4df5f9df"
+ },
+ {
+  "module": "SchubertSandwich.Paper.ShnpCheckSpec",
+  "path": "SchubertSandwich/Paper/ShnpCheckSpec.lean",
+  "origin_kind": "unchanged",
+  "sha256": "1e0a73dd7da7aa1452b2e7a700d94faceefc4f3b4082a46d1638ace2005edb05"
+ },
+ {
+  "module": "SchubertSandwich.Paper.ShnpGramTest",
+  "path": "SchubertSandwich/Paper/ShnpGramTest.lean",
+  "origin_kind": "unchanged",
+  "sha256": "6159d5dceb84a9cfbc828d3628e83c33df016549fe8da894be3e27f4646286b0"
+ },
+ {
+  "module": "SchubertSandwich.Paper.ShnpQuarterTarget",
+  "path": "SchubertSandwich/Paper/ShnpQuarterTarget.lean",
+  "origin_kind": "unchanged",
+  "sha256": "8b055311993a6f1fc336e864c07d7d80ebc695c6d27dc2527bfea1afecfc19ce"
+ },
+ {
+  "module": "SchubertSandwich.Paper.ShnpTableBitCount",
+  "path": "SchubertSandwich/Paper/ShnpTableBitCount.lean",
+  "origin_kind": "unchanged",
+  "sha256": "3846885cdca1fd759aa5725748e1e8525599d894ba742cf63c4084d1a99f03e4"
+ },
+ {
+  "module": "SchubertSandwich.Paper.ShnpTargetSelection",
+  "path": "SchubertSandwich/Paper/ShnpTargetSelection.lean",
+  "origin_kind": "unchanged",
+  "sha256": "5e66dead904f7c1ae1e62508b6e849f0e756ac9f2a1372b2b8f601d40f9c4922"
  },
  {
   "module": "SchubertSandwich.Paper.SignedCoefficientTrace",
@@ -22662,6 +22746,12 @@
   "sha256": "daaab2f17bb5be9038ca1a3380eebc2fbd65fb2d0a4ceae133ea776c82f0f46b"
  },
  {
+  "module": "SchubertSandwich.RelativizedClasses.AdvisedPairBuild",
+  "path": "SchubertSandwich/RelativizedClasses/AdvisedPairBuild.lean",
+  "origin_kind": "unchanged",
+  "sha256": "90bec1c6d256cb4641773b6ea02b19c2c18b0deb9ab85a9fd622e8e2e8cd6158"
+ },
+ {
   "module": "SchubertSandwich.RelativizedClasses.Basic",
   "path": "SchubertSandwich/RelativizedClasses/Basic.lean",
   "origin_kind": "unchanged",
@@ -22968,6 +23058,12 @@
   "sha256": "f85c5c3189cee80774eed23622c715fea3d1cc26f9215e0fba50da233be3238f"
  },
  {
+  "module": "SchubertSandwich.RelativizedClasses.CompositionExactTime",
+  "path": "SchubertSandwich/RelativizedClasses/CompositionExactTime.lean",
+  "origin_kind": "unchanged",
+  "sha256": "8bd22be3012e91fd8211d6a684c595ae92b5aaa2527845fa39791f3f55f7cab4"
+ },
+ {
   "module": "SchubertSandwich.RelativizedClasses.CountAnswerResidue",
   "path": "SchubertSandwich/RelativizedClasses/CountAnswerResidue.lean",
   "origin_kind": "unchanged",
@@ -23014,6 +23110,12 @@
   "path": "SchubertSandwich/RelativizedClasses/ExponentialWorkspaceBound.lean",
   "origin_kind": "unchanged",
   "sha256": "2a9ee734e8cbcb87c1d1e85dcad3ad7a5f27736cc8590529e7915e4d39b75e0b"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.FinishWorkWord",
+  "path": "SchubertSandwich/RelativizedClasses/FinishWorkWord.lean",
+  "origin_kind": "unchanged",
+  "sha256": "8c9cbb002492aa9b4cbf78adb593e7adc8708fac47022913ed9210bc7015980d"
  },
  {
   "module": "SchubertSandwich.RelativizedClasses.FiniteCountTable",
@@ -23793,7 +23895,7 @@
   "module": "SchubertSandwich.RelativizedClasses.Main",
   "path": "SchubertSandwich/RelativizedClasses/Main.lean",
   "origin_kind": "unchanged",
-  "sha256": "017952d55984f031789bbf7c8e64270606df0be4f27cd154b664e3bb16782386"
+  "sha256": "a9a659dce0e586c5a4c5d330b358297ef535b8385a3712bfd81f8f4d3170dfbe"
  },
  {
   "module": "SchubertSandwich.RelativizedClasses.Metric",
@@ -23910,6 +24012,12 @@
   "sha256": "7e6a83c4e95c125f2021007bc49ab0fa0c2696be30858392f9586298e1122c8e"
  },
  {
+  "module": "SchubertSandwich.RelativizedClasses.PairWorkWithInput",
+  "path": "SchubertSandwich/RelativizedClasses/PairWorkWithInput.lean",
+  "origin_kind": "unchanged",
+  "sha256": "5d3e3cabf9d6bf7d4811858e9c98ab5bceee862ccdb3d5f0d866696dc1a7d308"
+ },
+ {
   "module": "SchubertSandwich.RelativizedClasses.ParallelGateDecoding",
   "path": "SchubertSandwich/RelativizedClasses/ParallelGateDecoding.lean",
   "origin_kind": "unchanged",
@@ -23932,6 +24040,12 @@
   "path": "SchubertSandwich/RelativizedClasses/ParityCounts.lean",
   "origin_kind": "unchanged",
   "sha256": "b9003c1f117f1fc01994a5e32dd8910d3d6ca489f6ccf5f389e5b03be1d80e41"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.PreparePairedWork",
+  "path": "SchubertSandwich/RelativizedClasses/PreparePairedWork.lean",
+  "origin_kind": "unchanged",
+  "sha256": "ac4530df313d8ed315a62fadfe035f5d43384b00c4eac1a39c208865f44a46da"
  },
  {
   "module": "SchubertSandwich.RelativizedClasses.Preprocessing",
@@ -23964,10 +24078,148 @@
   "sha256": "04b8f34fe7b01675b7c7c1ea8ebc890df51b4bf7c2b23ba9547b048b3acda80a"
  },
  {
+  "module": "SchubertSandwich.RelativizedClasses.SplitPairWork",
+  "path": "SchubertSandwich/RelativizedClasses/SplitPairWork.lean",
+  "origin_kind": "unchanged",
+  "sha256": "c1cdfb6ead0ba85dad95b267a8665ab5bb7767d86950ccc634c09f6ac0d93130"
+ },
+ {
   "module": "SchubertSandwich.RelativizedClasses.TapeTransport",
   "path": "SchubertSandwich/RelativizedClasses/TapeTransport.lean",
   "origin_kind": "unchanged",
   "sha256": "60f8c251da1ed892294b7a042d451fc951c6969ab96674e60e83cd3b04466883"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.TimedOracleBooleanUpdate",
+  "path": "SchubertSandwich/RelativizedClasses/TimedOracleBooleanUpdate.lean",
+  "origin_kind": "unchanged",
+  "sha256": "f8d0708458e866fba7a8938257ae5267ff318a24ad120bbb70d82f7750911956"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.TimedOracleConfinement",
+  "path": "SchubertSandwich/RelativizedClasses/TimedOracleConfinement.lean",
+  "origin_kind": "unchanged",
+  "sha256": "b9c3fa8c51374d622060656a0147acc00f69feb9e316151cedbf940e4465b388"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.TimedOracleEntry",
+  "path": "SchubertSandwich/RelativizedClasses/TimedOracleEntry.lean",
+  "origin_kind": "unchanged",
+  "sha256": "42fc684dbebd352ec1977f79bb0d08f60d3e2dab47ce17e5ef5573818b8a46fd"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.TimedOracleFanout",
+  "path": "SchubertSandwich/RelativizedClasses/TimedOracleFanout.lean",
+  "origin_kind": "unchanged",
+  "sha256": "0dbb6f3e19ecbd6834387e8f8640ca8f2fa916b93fd2adfb3deebc2e1fa9074b"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.TimedOracleIterate",
+  "path": "SchubertSandwich/RelativizedClasses/TimedOracleIterate.lean",
+  "origin_kind": "unchanged",
+  "sha256": "9ec189d50d146da36c2bd98d46ac395aecd63ebe8c69bb79f914a4078623b0d1"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.TimedOracleIteration",
+  "path": "SchubertSandwich/RelativizedClasses/TimedOracleIteration.lean",
+  "origin_kind": "unchanged",
+  "sha256": "454ad527e1ba398a9df3666cd8b8d6758f69002aa5d347e822e21189e1588246"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.TimedOracleIterSetup",
+  "path": "SchubertSandwich/RelativizedClasses/TimedOracleIterSetup.lean",
+  "origin_kind": "unchanged",
+  "sha256": "24404bd271d98eda4d4457b640e77478d8299feb85894b1f156cbfdc850e2962"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.TimedOracleIterStep",
+  "path": "SchubertSandwich/RelativizedClasses/TimedOracleIterStep.lean",
+  "origin_kind": "unchanged",
+  "sha256": "7c45d45346bcedb58269ad3660385b234a27d9a39de4a79735944da5075e400f"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.TimedOracleLoop",
+  "path": "SchubertSandwich/RelativizedClasses/TimedOracleLoop.lean",
+  "origin_kind": "unchanged",
+  "sha256": "bf85abe81a353467b72ecabe1dd57db82407803ec0813aec49ce8a543c7a314b"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.TimedOracleMachine",
+  "path": "SchubertSandwich/RelativizedClasses/TimedOracleMachine.lean",
+  "origin_kind": "unchanged",
+  "sha256": "fe387ea3e53b996011010180a5e774d0e6550bb14bf9049b0f9cc134c483fde2"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.TimedOraclePairedCall",
+  "path": "SchubertSandwich/RelativizedClasses/TimedOraclePairedCall.lean",
+  "origin_kind": "unchanged",
+  "sha256": "7e6ce3bf3b6646dd9ee17de1182d40761f000d6c1eebff79e87e8bfb0ea682ec"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.TimedOraclePlacement",
+  "path": "SchubertSandwich/RelativizedClasses/TimedOraclePlacement.lean",
+  "origin_kind": "unchanged",
+  "sha256": "9ee6b65110bdfee669c2aec1ee6ed2941ba945b62a7da065e553c0fdc84e151f"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.TimedOraclePostcomp",
+  "path": "SchubertSandwich/RelativizedClasses/TimedOraclePostcomp.lean",
+  "origin_kind": "unchanged",
+  "sha256": "0c97ecaa4d26ebc01dfd0ef171db40df3a52a44f898c6127cd516c89b5bccd07"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.TimedOraclePrecomp",
+  "path": "SchubertSandwich/RelativizedClasses/TimedOraclePrecomp.lean",
+  "origin_kind": "unchanged",
+  "sha256": "f20d61c307a42f7bd46f3199796357918e396435331b046efe5bdfa8a2a38607"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.TimedOracleQuery",
+  "path": "SchubertSandwich/RelativizedClasses/TimedOracleQuery.lean",
+  "origin_kind": "unchanged",
+  "sha256": "6a0d36f679f6515bc6e7423ad27c36b3492fce6a1c0278989d56f592f062d3ef"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.TimedOracleRetarget",
+  "path": "SchubertSandwich/RelativizedClasses/TimedOracleRetarget.lean",
+  "origin_kind": "unchanged",
+  "sha256": "abe501ee403a9db932a39d557f5e1f3a7b22a7e750090d5ebd1c47e916fa5a30"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.TimedOracleSeparateAdvice",
+  "path": "SchubertSandwich/RelativizedClasses/TimedOracleSeparateAdvice.lean",
+  "origin_kind": "unchanged",
+  "sha256": "36be1fe87fdcd11032c159aa28605300837714f25114f1287c78da4c43a6c645"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.TimedOracleSequence",
+  "path": "SchubertSandwich/RelativizedClasses/TimedOracleSequence.lean",
+  "origin_kind": "unchanged",
+  "sha256": "fc56498335b56136f018b499cb475b7d4a9b97e2e4cd39cc40eddb12321d54c2"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.TimedOracleSuffix",
+  "path": "SchubertSandwich/RelativizedClasses/TimedOracleSuffix.lean",
+  "origin_kind": "unchanged",
+  "sha256": "58cbc0b07076278ca2266ceb9f79c1039905f6cd13a8102ef2f9111bd365f2a9"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.TimedOracleSuffixCall",
+  "path": "SchubertSandwich/RelativizedClasses/TimedOracleSuffixCall.lean",
+  "origin_kind": "unchanged",
+  "sha256": "c0130d07ec020bd83a8b3837292b898fde362ad0dadb4da203f6c9239f1804b9"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.TimedOracleWorkCall",
+  "path": "SchubertSandwich/RelativizedClasses/TimedOracleWorkCall.lean",
+  "origin_kind": "unchanged",
+  "sha256": "3f816bdd35da00db9527eb6bb28c514b80d5a5c515042fbfccaa9100611e30b3"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.TimedOracleWorkOutput",
+  "path": "SchubertSandwich/RelativizedClasses/TimedOracleWorkOutput.lean",
+  "origin_kind": "unchanged",
+  "sha256": "5b84c242cf33c0c385bd1c6f663d267e733fdffe2536a667f5387926406a9f10"
  },
  {
   "module": "SchubertSandwich.RelativizedClasses.TranscriptSimulation",
@@ -23998,6 +24250,18 @@
   "path": "SchubertSandwich/RelativizedClasses/WitnessCardinality.lean",
   "origin_kind": "unchanged",
   "sha256": "a2c367f1d219be194539a2c02a5682c606daed7654e0df8962f7422037ddee2a"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.WorkToOutput",
+  "path": "SchubertSandwich/RelativizedClasses/WorkToOutput.lean",
+  "origin_kind": "unchanged",
+  "sha256": "9e9f512654d8cc14579bb8201e87eb94a724899370c5dc7e046e9ebc1f4af296"
+ },
+ {
+  "module": "SchubertSandwich.RelativizedClasses.WorkWordPreparation",
+  "path": "SchubertSandwich/RelativizedClasses/WorkWordPreparation.lean",
+  "origin_kind": "unchanged",
+  "sha256": "3c8e7b83dcad923a0e0b87e58b58156f931c8900f49f0dcee14aa8525f1e9ed5"
  },
  {
   "module": "SchubertSandwich.RelativizedClasses.ZimandCircuitSeparation",
@@ -25810,5 +26074,125 @@
   "path": "SchubertSandwich/SchubertPolynomials/Stability/Staircase.lean",
   "origin_kind": "unchanged",
   "sha256": "38ee5f0d2158258e48bf70a7921847e1cb91a61cc601aa11e57a71f30049dc7f"
+ },
+ {
+  "module": "SchubertSandwich.StrongHardness.CertifiedWords",
+  "path": "SchubertSandwich/StrongHardness/CertifiedWords.lean",
+  "origin_kind": "unchanged",
+  "sha256": "a90d6469d0746eca985125489827cb4fcd14c07f832cb6134dae503000a06ef6"
+ },
+ {
+  "module": "SchubertSandwich.StrongHardness.ClockBounds",
+  "path": "SchubertSandwich/StrongHardness/ClockBounds.lean",
+  "origin_kind": "unchanged",
+  "sha256": "5baacd8910a3ada61799f0a8e5ff381ba19b5d207c20202ff58a87d4a8cc7771"
+ },
+ {
+  "module": "SchubertSandwich.StrongHardness.GeneratorSpec",
+  "path": "SchubertSandwich/StrongHardness/GeneratorSpec.lean",
+  "origin_kind": "unchanged",
+  "sha256": "81020e577f18b9ac571755b3432626e23f73a7a4e4e2e30e70aac78e96b37d10"
+ },
+ {
+  "module": "SchubertSandwich.StrongHardness.HardnessHypothesis",
+  "path": "SchubertSandwich/StrongHardness/HardnessHypothesis.lean",
+  "origin_kind": "unchanged",
+  "sha256": "c5acb0bb97cd33e1bea5e4332907150039f70e254ae607b2c12573ce4f345b15"
+ },
+ {
+  "module": "SchubertSandwich.StrongHardness.IdentityClock",
+  "path": "SchubertSandwich/StrongHardness/IdentityClock.lean",
+  "origin_kind": "unchanged",
+  "sha256": "db86ca7c77f7de5b347e078cc0527b0e0b0df483e5368d9c7e1e2e3cfeb8d220"
+ },
+ {
+  "module": "SchubertSandwich.StrongHardness.IdentityClockCounter",
+  "path": "SchubertSandwich/StrongHardness/IdentityClockCounter.lean",
+  "origin_kind": "unchanged",
+  "sha256": "9a3d0b9ca862bb94f9dd6b409bba152a5c00747663f07842b25c3fe927d4c50e"
+ },
+ {
+  "module": "SchubertSandwich.StrongHardness.IsolatingDecoder",
+  "path": "SchubertSandwich/StrongHardness/IsolatingDecoder.lean",
+  "origin_kind": "unchanged",
+  "sha256": "32b9c7c6b6f15ecedda954fc50e39e8474e3b874edd7fa9f2fc29c180caae250"
+ },
+ {
+  "module": "SchubertSandwich.StrongHardness.IsolatingDecoderNP",
+  "path": "SchubertSandwich/StrongHardness/IsolatingDecoderNP.lean",
+  "origin_kind": "unchanged",
+  "sha256": "8c3f8a1b4304c46a927a418b61e600f59fc74870ae7fbf84fbbb6035737e8778"
+ },
+ {
+  "module": "SchubertSandwich.StrongHardness.IsolatingDecoderPass",
+  "path": "SchubertSandwich/StrongHardness/IsolatingDecoderPass.lean",
+  "origin_kind": "unchanged",
+  "sha256": "ed40116741257712538dab7697aff7556410d20a02adbc8333876eed4240ad73"
+ },
+ {
+  "module": "SchubertSandwich.StrongHardness.IsolatingDecoderPrinter",
+  "path": "SchubertSandwich/StrongHardness/IsolatingDecoderPrinter.lean",
+  "origin_kind": "unchanged",
+  "sha256": "649707174b878ebcdd501397e782738dcaa3c47250ccef0bdbad803e0bcde427"
+ },
+ {
+  "module": "SchubertSandwich.StrongHardness.IsolatingDecoderQuery",
+  "path": "SchubertSandwich/StrongHardness/IsolatingDecoderQuery.lean",
+  "origin_kind": "unchanged",
+  "sha256": "ef76cc87e984f3197e245c718e31147e93a5f331c494f8f0a832fb9d27b2d1b8"
+ },
+ {
+  "module": "SchubertSandwich.StrongHardness.IsolationBounds",
+  "path": "SchubertSandwich/StrongHardness/IsolationBounds.lean",
+  "origin_kind": "unchanged",
+  "sha256": "fb0142510bd086c7a6447c4e73ee6575e6293cd5359aca8ec74958f2f7ce7a8b"
+ },
+ {
+  "module": "SchubertSandwich.StrongHardness.IterationRuntimeBound",
+  "path": "SchubertSandwich/StrongHardness/IterationRuntimeBound.lean",
+  "origin_kind": "unchanged",
+  "sha256": "70242b4257e557db5a79a8416f34768f532982568c5f32b6bf25de432c300694"
+ },
+ {
+  "module": "SchubertSandwich.StrongHardness.Main",
+  "path": "SchubertSandwich/StrongHardness/Main.lean",
+  "origin_kind": "unchanged",
+  "sha256": "59f06c82246b1f85e01eecb066c91f3f100c75cfb2e3d4700605ea8b0eb29893"
+ },
+ {
+  "module": "SchubertSandwich.StrongHardness.PolynomialClocks",
+  "path": "SchubertSandwich/StrongHardness/PolynomialClocks.lean",
+  "origin_kind": "unchanged",
+  "sha256": "470c03c64bcbaf89522b62414a67001b58bec90b0d7fd63b03976a593ec8e264"
+ },
+ {
+  "module": "SchubertSandwich.StrongHardness.PolynomialIteration",
+  "path": "SchubertSandwich/StrongHardness/PolynomialIteration.lean",
+  "origin_kind": "unchanged",
+  "sha256": "800909ff6ffe532b85c31250e06c113bacff47fca875de8c5ba2b0529ae89305"
+ },
+ {
+  "module": "SchubertSandwich.StrongHardness.PolynomialWords",
+  "path": "SchubertSandwich/StrongHardness/PolynomialWords.lean",
+  "origin_kind": "unchanged",
+  "sha256": "c81d55c3ee0a1d669ba8a5c938f11fb4dca811b5ea2305c04e9746a44f90382c"
+ },
+ {
+  "module": "SchubertSandwich.StrongHardness.PrimeIsolation",
+  "path": "SchubertSandwich/StrongHardness/PrimeIsolation.lean",
+  "origin_kind": "unchanged",
+  "sha256": "97c4c066f9885629c320181d6d13ee145422981e0073725f8d4b03a8cffb30eb"
+ },
+ {
+  "module": "SchubertSandwich.StrongHardness.UnaryPrinterTotal",
+  "path": "SchubertSandwich/StrongHardness/UnaryPrinterTotal.lean",
+  "origin_kind": "unchanged",
+  "sha256": "ff37e312802d2e231ed2f991e6e11685d74b17f243f1d79faf9bde360ba7ca2b"
+ },
+ {
+  "module": "SchubertSandwich.StrongHardness.UniformNPTests",
+  "path": "SchubertSandwich/StrongHardness/UniformNPTests.lean",
+  "origin_kind": "unchanged",
+  "sha256": "58ed65707ad7f4b1f8cb95b94b6ccebd94237b96767c3abaa8b3bd1e6e9ded5b"
  }
 ]

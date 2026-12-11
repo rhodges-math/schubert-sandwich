@@ -14,17 +14,19 @@ abstract: >-
   two polynomial-time predicates with expected gap at most 2^-s (Theorem 1.4);
   membership in #P^NP with one NP query per branch (Theorem 1.7) and of the
   bounded threshold problem in NP (Corollary 1.8); and membership in #P under
-  Zimand's circuit hardness hypothesis, taken as an explicit hypothesis (Theorem 1.9),
+  Zimand's circuit hardness hypothesis or Korten and Santhanam's SH(NP,1),
+  taken as explicit hypotheses (Theorem 1.9, with Appendix A),
   together with every other statement of the paper. The accompanying libraries
   develop Schubert structure constants as generic intersection numbers and as
   Schubert-polynomial structure constants, relativized, randomized and
   space-bounded complexity classes, range avoidance, Valiant's theorem on the
   permanent, Milnor's bound and roadmap paths for real algebraic sets, and
-  uniform parallel algorithms of Renegar, Neff and Borodin.
+  uniform parallel algorithms of Renegar, Neff and Borodin, and strong hardness
+  with the prime isolation of Buhrman, Fortnow and Laplante.
 authors:
   - family-names: Hodges
     given-names: Reuven
-version: "1.0.0"
+version: "1.1.0"
 repository-code: "https://github.com/rhodges-math/schubert-sandwich"
 license: Apache-2.0
 keywords:

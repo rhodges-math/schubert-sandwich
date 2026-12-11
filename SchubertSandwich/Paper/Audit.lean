@@ -16,6 +16,7 @@ import SchubertSandwich.Permanents.Main
 import SchubertSandwich.RealAlgebraicSets.Main
 import SchubertSandwich.ConditionalCounting.Main
 import SchubertSandwich.AlgebraicAlgorithms.Main
+import SchubertSandwich.StrongHardness.Main
 import SchubertSandwich.Paper.Main
 
 /-! # Axiom audit
@@ -207,10 +208,19 @@ The axioms used by every result of the statement index.
 #print axioms RelativizedClasses.pspace_ne_exp_of_zimandCircuit
 #print axioms RelativizedClasses.E_subset_EXP
 #print axioms RelativizedClasses.CircuitIteration.circuitOrbit_pspaceComplete
-#print axioms Sandwich.zimandSchubert
-#print axioms Sandwich.ZimandSchubert
+#print axioms StrongHardness.StrongHardnessNP
+#print axioms StrongHardness.HardForSATPrinters
+#print axioms StrongHardness.HardnessBounds
+#print axioms StrongHardness.UnaryPrinter
+#print axioms StrongHardness.StrongHardnessNP.polynomialWords
+#print axioms StrongHardness.polynomialIdentity_hardnessBounds
+#print axioms Sandwich.conditionalSchubert
+#print axioms Sandwich.ConditionalSchubert
 #print axioms Sandwich.ZimandSchubertConclusion
 #print axioms Sandwich.zimandSchubertConclusion_of_mem
+#print axioms Sandwich.zimandSchubertConclusion_of_targets
+#print axioms Sandwich.zimandSchubert
+#print axioms Sandwich.ZimandSchubert
 #print axioms Permanents.exactlyOneConstraints_spec
 #print axioms Permanents.constraintMultigraph_spec
 #print axioms Permanents.constraintMultigraphExample_spec
@@ -847,3 +857,22 @@ The axioms used by every result of the statement index.
 #print axioms Sandwich.TargetTableBit
 #print axioms Sandwich.tableProgram_recursion
 #print axioms Sandwich.targetStarts
+#print axioms Sandwich.shnpTargetSelection
+#print axioms Sandwich.shnpSelect
+#print axioms Sandwich.shnpSelect_mem_FP
+#print axioms Sandwich.shnpSelect_spec
+#print axioms Sandwich.exists_nearExceptionalWords_card
+#print axioms Sandwich.RecordEvaluates.unique
+#print axioms StrongHardness.exists_isolating_prime
+#print axioms StrongHardness.exists_isolatingDecoder
+#print axioms StrongHardness.isolationQueryLanguage_mem_NP
+#print axioms StrongHardness.decoderAdvice_length
+#print axioms StrongHardness.decoderTime_le
+#print axioms StrongHardness.exists_adviceExponent
+#print axioms Sandwich.exists_shnpCertifier
+#print axioms StrongHardness.CertifiedWord
+#print axioms Sandwich.ShnpPasses
+#print axioms Sandwich.shnpPasses_sound
+#print axioms Sandwich.shnpPasses_complete
+#print axioms LinearProgramming.posDef_iff_leadingMinor_pos
+#print axioms LinearProgramming.exists_unit_norm_le_iff_not_posDef

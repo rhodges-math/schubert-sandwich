@@ -1,0 +1,26 @@
+import SchubertSandwich.StrongHardness.CertifiedWords
+import SchubertSandwich.StrongHardness.ClockBounds
+import SchubertSandwich.StrongHardness.GeneratorSpec
+import SchubertSandwich.StrongHardness.HardnessHypothesis
+import SchubertSandwich.StrongHardness.IdentityClock
+import SchubertSandwich.StrongHardness.IdentityClockCounter
+import SchubertSandwich.StrongHardness.IsolatingDecoder
+import SchubertSandwich.StrongHardness.IsolatingDecoderNP
+import SchubertSandwich.StrongHardness.IsolatingDecoderPass
+import SchubertSandwich.StrongHardness.IsolatingDecoderPrinter
+import SchubertSandwich.StrongHardness.IsolatingDecoderQuery
+import SchubertSandwich.StrongHardness.IsolationBounds
+import SchubertSandwich.StrongHardness.IterationRuntimeBound
+import SchubertSandwich.StrongHardness.PolynomialClocks
+import SchubertSandwich.StrongHardness.PolynomialIteration
+import SchubertSandwich.StrongHardness.PolynomialWords
+import SchubertSandwich.StrongHardness.PrimeIsolation
+import SchubertSandwich.StrongHardness.UnaryPrinterTotal
+import SchubertSandwich.StrongHardness.UniformNPTests
+
+/-! # Strong hardness against SAT-oracle printers
+
+Public modules for this library: Korten and Santhanam's strong hardness hypothesis, its
+polynomial-time case, prime isolation, and a SAT-oracle decoder that prints the unique certified
+word with a given residue.
+-/

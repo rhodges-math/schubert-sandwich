@@ -1,8 +1,8 @@
 # Source scope and verification
 
-This repository contains the 4463-module Lean library `SchubertSandwich`, in nineteen parts:
+This repository contains the 4366-module Lean library `SchubertSandwich`, in twenty parts:
 
-- 38 modules of `SchubertSandwich/LinearProgramming/` (exact rational linear algebra and linear
+- 39 modules of `SchubertSandwich/LinearProgramming/` (exact rational linear algebra and linear
   programming);
 - 42 of `SchubertSandwich/Encodings/` (binary encodings and their polynomial-time codecs);
 - 10 of `SchubertSandwich/RationalRotations/` (rational rotations);
@@ -22,14 +22,16 @@ This repository contains the 4463-module Lean library `SchubertSandwich`, in nin
 - 117 of `SchubertSandwich/CompactIncidence/` (the compact incidence map);
 - 23 of `SchubertSandwich/CubeCovers/` (cube covers and certified affine data);
 - 8 of `SchubertSandwich/ConditionalCounting/` (local geometry of exact fiber counts);
-- 294 of `SchubertSandwich/RelativizedClasses/` (relativized, randomized and space-bounded
+- 258 of `SchubertSandwich/RelativizedClasses/` (relativized, randomized and space-bounded
   complexity classes);
-- 1591 of `SchubertSandwich/AlgebraicAlgorithms/` (uniform parallel algorithms for real algebraic
+- 1499 of `SchubertSandwich/AlgebraicAlgorithms/` (uniform parallel algorithms for real algebraic
   computation);
 - 44 of `SchubertSandwich/RangeAvoidance/` (range avoidance);
 - 301 of `SchubertSandwich/Permanents/` (the parsimonious Cook–Levin theorem, interval
   permanents and the completeness of the zero-one permanent);
-- 723 of `SchubertSandwich/Paper/` (the paper).
+- 20 of `SchubertSandwich/StrongHardness/` (Korten and Santhanam's strong hardness hypothesis,
+  prime isolation and the isolating decoder);
+- 733 of `SchubertSandwich/Paper/` (the paper).
 
 The general libraries import only Mathlib, Tau Ceti, the vendored complexitylib and each other, as
 recorded in `LIBRARY_MANIFEST.json`, and none imports `SchubertSandwich/Paper/`. All local imports

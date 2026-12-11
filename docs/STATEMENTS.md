@@ -16,10 +16,10 @@ the repository root.
 | Monk inputs and single-cycle Pieri inputs (Section 1.1) | — | formalized |
 | The class $\\#\mathrm{P}$ (Section 1.1) | — | formalized |
 | The class $\mathrm{GapP}$ (Section 1.1) | — | formalized |
+| Panova's unary Littlewood–Richardson theorem (Section 1.2) | — | not formalized |
 | Metric reductions (Section 1.2) | — | formalized |
 | $3$-CNF formulas and $\\#\mathrm{SAT}$ (Section 1.2) | — | formalized |
 | Theorem 1.1 | `thm:low-bits` | formalized |
-| Panova's unary Littlewood–Richardson theorem (Section 1.2) | — | not formalized |
 | Parsimonious reductions and $\mathrm{RP}$ (Section 1.2) | — | not formalized |
 | The class $\oplus\mathrm{P}$ and SchubertOdd (Section 1.2) | — | formalized |
 | Corollary 1.2 | `cor:schubert-odd` | formalized |
@@ -35,6 +35,7 @@ the repository root.
 | Zimand's hypothesis (Section 1.4) | — | formalized |
 | Applications of Zimand's hypothesis (Section 1.4) | — | not formalized |
 | The hierarchy of hardness hypotheses (Section 1.4) | — | not formalized |
+| Korten and Santhanam's $\mathsf{SH}(\mathrm{NP},1)$ (Section 1.4) | — | formalized |
 | Theorem 1.9 | `thm:conditional-zimand` | formalized |
 | Interval allocations (Section 2) | — | formalized |
 | Exactly-one constraints (Section 2.1) | — | formalized |
@@ -187,6 +188,8 @@ the repository root.
 | Lemma 6.30 | `lem:conditional-rounding` | formalized |
 | Lemma 6.32 | `lem:conditional-sequence-count` | formalized |
 | Lemma 6.34 | `lem:conditional-table-bit` | formalized |
+| Proposition A.1 | `prop:conditional-selection-shnp` | formalized |
+| Equation (A.2) | `eq:shnp-cover` | formalized |
 
 ## Statements
 
@@ -296,6 +299,13 @@ Status: **formalized**
 - `RelativizedClasses.gapP_spec` ([SchubertSandwich/RelativizedClasses/GapPSpec.lean](../SchubertSandwich/RelativizedClasses/GapPSpec.lean))
 - `RelativizedClasses.GapP` ([SchubertSandwich/RelativizedClasses/Parity.lean](../SchubertSandwich/RelativizedClasses/Parity.lean))
 
+### Panova's unary Littlewood–Richardson theorem (Section 1.2)
+
+Status: **not formalized**
+
+Not formalized: the paper cites this result of another work as background, and no proof uses it.
+
+
 ### Metric reductions (Section 1.2)
 
 Status: **formalized**
@@ -330,13 +340,6 @@ Here a $3$-CNF formula on $N$ variables is given together with $1^N$, so that al
 - `Sandwich.satPieriQuery_mem_FP` ([SchubertSandwich/Paper/SATPieriProgram.lean](../SchubertSandwich/Paper/SATPieriProgram.lean))
 - `Sandwich.satCountingMetricReduction_restricted` ([SchubertSandwich/Paper/SATCountingMetric.lean](../SchubertSandwich/Paper/SATCountingMetric.lean))
 - `Sandwich.pieriSequence_card_eq_allocations` ([SchubertSandwich/Paper/PieriAllocationEquiv.lean](../SchubertSandwich/Paper/PieriAllocationEquiv.lean))
-
-### Panova's unary Littlewood–Richardson theorem (Section 1.2)
-
-Status: **not formalized**
-
-Not formalized: the paper cites this result of another work as background, and no proof uses it.
-
 
 ### Parsimonious reductions and $\mathrm{RP}$ (Section 1.2)
 
@@ -522,16 +525,32 @@ Status: **not formalized**
 Not formalized: background, and no proof uses it. The consequence $\mathrm{PSPACE}\ne\mathrm{EXP}$ stated in the same paragraph is formalized with Zimand's hypothesis (Section 1.4).
 
 
+### Korten and Santhanam's $\mathsf{SH}(\mathrm{NP},1)$ (Section 1.4)
+
+Status: **formalized**
+
+A Lean proposition and a hypothesis of Theorem 1.9 and Proposition A.1, never an axiom. It is stated for every admissible pair of time and output-length bounds, with $\epsilon$ written as a ratio $p/q$ of positive integers: advice of length $m$ with $m^q\le L^p$ and running time $t$ with $t^q\le T(L)^p$, for deterministic machines with a $\mathrm{SAT}$ oracle. The case the paper uses, every polynomial clock $(L+1)^K$ with $p$ and $q$ independent of $K$, is derived from it.
+
+- `StrongHardness.StrongHardnessNP` ([SchubertSandwich/StrongHardness/HardnessHypothesis.lean](../SchubertSandwich/StrongHardness/HardnessHypothesis.lean))
+- `StrongHardness.HardForSATPrinters` ([SchubertSandwich/StrongHardness/HardnessHypothesis.lean](../SchubertSandwich/StrongHardness/HardnessHypothesis.lean))
+- `StrongHardness.HardnessBounds` ([SchubertSandwich/StrongHardness/HardnessHypothesis.lean](../SchubertSandwich/StrongHardness/HardnessHypothesis.lean))
+- `StrongHardness.UnaryPrinter` ([SchubertSandwich/StrongHardness/HardnessHypothesis.lean](../SchubertSandwich/StrongHardness/HardnessHypothesis.lean))
+- `StrongHardness.StrongHardnessNP.polynomialWords` ([SchubertSandwich/StrongHardness/PolynomialWords.lean](../SchubertSandwich/StrongHardness/PolynomialWords.lean))
+- `StrongHardness.polynomialIdentity_hardnessBounds` ([SchubertSandwich/StrongHardness/PolynomialClocks.lean](../SchubertSandwich/StrongHardness/PolynomialClocks.lean))
+
 ### Theorem 1.9 (`thm:conditional-zimand`)
 
 Status: **formalized**
 
-Stated under either form of Zimand's hypothesis. In the parsimonious reduction, $\\#\mathrm{SAT}$ is evaluated on CNF formulas given together with $1^N$ for their number $N$ of variables and is $0$ on strings that do not encode such a formula.
+Stated under the disjunction of Zimand's circuit hardness hypothesis and $\mathsf{SH}(\mathrm{NP},1)$, two Lean propositions, neither an axiom. In the parsimonious reduction, $\\#\mathrm{SAT}$ is evaluated on CNF formulas given together with $1^N$ for their number $N$ of variables and is $0$ on strings that do not encode such a formula.
 
-- `Sandwich.zimandSchubert` ([SchubertSandwich/Paper/ConditionalCountingTheorem.lean](../SchubertSandwich/Paper/ConditionalCountingTheorem.lean))
-- `Sandwich.ZimandSchubert` ([SchubertSandwich/Paper/ConditionalTargetSelection.lean](../SchubertSandwich/Paper/ConditionalTargetSelection.lean))
+- `Sandwich.conditionalSchubert` ([SchubertSandwich/Paper/ConditionalCountingTheorem.lean](../SchubertSandwich/Paper/ConditionalCountingTheorem.lean))
+- `Sandwich.ConditionalSchubert` ([SchubertSandwich/Paper/ConditionalCountingTheorem.lean](../SchubertSandwich/Paper/ConditionalCountingTheorem.lean))
 - `Sandwich.ZimandSchubertConclusion` ([SchubertSandwich/Paper/ConditionalTargetSelection.lean](../SchubertSandwich/Paper/ConditionalTargetSelection.lean))
 - `Sandwich.zimandSchubertConclusion_of_mem` ([SchubertSandwich/Paper/ConditionalTargetSelection.lean](../SchubertSandwich/Paper/ConditionalTargetSelection.lean))
+- `Sandwich.zimandSchubertConclusion_of_targets` ([SchubertSandwich/Paper/ConditionalCountConclusion.lean](../SchubertSandwich/Paper/ConditionalCountConclusion.lean))
+- `Sandwich.zimandSchubert` ([SchubertSandwich/Paper/ConditionalCountingTheorem.lean](../SchubertSandwich/Paper/ConditionalCountingTheorem.lean))
+- `Sandwich.ZimandSchubert` ([SchubertSandwich/Paper/ConditionalTargetSelection.lean](../SchubertSandwich/Paper/ConditionalTargetSelection.lean))
 
 ### Interval allocations (Section 2)
 
@@ -2011,3 +2030,37 @@ Here TableBit is a program on a state word of length $\mathrm{poly}(n+\log L)$ w
 - `Sandwich.TargetTableBit` ([SchubertSandwich/Paper/ConditionalTableBitSpecification.lean](../SchubertSandwich/Paper/ConditionalTableBitSpecification.lean))
 - `Sandwich.tableProgram_recursion` ([SchubertSandwich/Paper/ConditionalTableRecursion.lean](../SchubertSandwich/Paper/ConditionalTableRecursion.lean))
 - `Sandwich.targetStarts` ([SchubertSandwich/Paper/ConditionalTargetDecoding.lean](../SchubertSandwich/Paper/ConditionalTargetDecoding.lean))
+
+### Proposition A.1 (`prop:conditional-selection-shnp`)
+
+Status: **formalized**
+
+The algorithm outputs the target of $f\_L$ with radius $\tau/4$, where $L=2^{D\lceil\log\_2 n\rceil}$. The bound on $|\mathcal B\_\tau|$ comes from Lemma 6.34, and the isolating prime of Buhrman, Fortnow and Laplante is proved here.
+
+- `Sandwich.shnpTargetSelection` ([SchubertSandwich/Paper/ShnpTargetSelection.lean](../SchubertSandwich/Paper/ShnpTargetSelection.lean))
+- `Sandwich.HasUniformRegularTargets` ([SchubertSandwich/Paper/ConditionalTargetSelection.lean](../SchubertSandwich/Paper/ConditionalTargetSelection.lean))
+- `Sandwich.shnpSelect` ([SchubertSandwich/Paper/ShnpQuarterTarget.lean](../SchubertSandwich/Paper/ShnpQuarterTarget.lean))
+- `Sandwich.shnpSelect_mem_FP` ([SchubertSandwich/Paper/ShnpQuarterTarget.lean](../SchubertSandwich/Paper/ShnpQuarterTarget.lean))
+- `Sandwich.shnpSelect_spec` ([SchubertSandwich/Paper/ShnpQuarterTarget.lean](../SchubertSandwich/Paper/ShnpQuarterTarget.lean))
+- `Sandwich.exists_nearExceptionalWords_card` ([SchubertSandwich/Paper/ShnpTableBitCount.lean](../SchubertSandwich/Paper/ShnpTableBitCount.lean))
+- `Sandwich.RecordEvaluates.unique` ([SchubertSandwich/Paper/ShnpTableBitCount.lean](../SchubertSandwich/Paper/ShnpTableBitCount.lean))
+- `StrongHardness.exists_isolating_prime` ([SchubertSandwich/StrongHardness/PrimeIsolation.lean](../SchubertSandwich/StrongHardness/PrimeIsolation.lean))
+- `StrongHardness.exists_isolatingDecoder` ([SchubertSandwich/StrongHardness/IsolatingDecoder.lean](../SchubertSandwich/StrongHardness/IsolatingDecoder.lean))
+- `StrongHardness.isolationQueryLanguage_mem_NP` ([SchubertSandwich/StrongHardness/IsolatingDecoderNP.lean](../SchubertSandwich/StrongHardness/IsolatingDecoderNP.lean))
+- `StrongHardness.decoderAdvice_length` ([SchubertSandwich/StrongHardness/IsolatingDecoderQuery.lean](../SchubertSandwich/StrongHardness/IsolatingDecoderQuery.lean))
+- `StrongHardness.decoderTime_le` ([SchubertSandwich/StrongHardness/IsolationBounds.lean](../SchubertSandwich/StrongHardness/IsolationBounds.lean))
+- `StrongHardness.exists_adviceExponent` ([SchubertSandwich/StrongHardness/IsolationBounds.lean](../SchubertSandwich/StrongHardness/IsolationBounds.lean))
+
+### Equation (A.2) (`eq:shnp-cover`)
+
+Status: **formalized**
+
+The certificate test works in the lifted cube $\[0,1\]^d$ and uses the global sup-norm bounds of Lemma 3.16, with $K=10^6d^3$ in place of $K\_0$, and the grid exponent $q=T+5d+24$, which gives $4(d+1)(K+1)\le2^{q-T}$. The value is compared exactly with $\tau/2$, and the least singular value test is decided exactly by Sylvester's criterion on an integer Gram matrix, whose leading principal minors come from fraction-free elimination.
+
+- `Sandwich.exists_shnpCertifier` ([SchubertSandwich/Paper/ShnpCertifier.lean](../SchubertSandwich/Paper/ShnpCertifier.lean))
+- `StrongHardness.CertifiedWord` ([SchubertSandwich/StrongHardness/CertifiedWords.lean](../SchubertSandwich/StrongHardness/CertifiedWords.lean))
+- `Sandwich.ShnpPasses` ([SchubertSandwich/Paper/ShnpCertificateSound.lean](../SchubertSandwich/Paper/ShnpCertificateSound.lean))
+- `Sandwich.shnpPasses_sound` ([SchubertSandwich/Paper/ShnpCertificateSound.lean](../SchubertSandwich/Paper/ShnpCertificateSound.lean))
+- `Sandwich.shnpPasses_complete` ([SchubertSandwich/Paper/ShnpCertificateComplete.lean](../SchubertSandwich/Paper/ShnpCertificateComplete.lean))
+- `LinearProgramming.posDef_iff_leadingMinor_pos` ([SchubertSandwich/LinearProgramming/Matrix/SylvesterCriterion.lean](../SchubertSandwich/LinearProgramming/Matrix/SylvesterCriterion.lean))
+- `LinearProgramming.exists_unit_norm_le_iff_not_posDef` ([SchubertSandwich/LinearProgramming/Matrix/SylvesterCriterion.lean](../SchubertSandwich/LinearProgramming/Matrix/SylvesterCriterion.lean))

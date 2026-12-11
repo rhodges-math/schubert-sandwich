@@ -1,6 +1,6 @@
 # Lean verification of *A Schubert Sandwich: #P-Hardness and Conditional Completeness*
 
-This repository, `rhodges-math/schubert-sandwich` (release 1.0.0), contains a
+This repository, `rhodges-math/schubert-sandwich` (release 1.1.0), contains a
 Lean 4 formalization of *A Schubert Sandwich: #P-Hardness and Conditional
 Completeness* (Reuven Hodges and Hanzhang Yin, 2026), [arXiv:2612.11453](https://arxiv.org/abs/2612.11453).
 
@@ -21,7 +21,8 @@ $2^{-s}$, so that $\mathrm{Schubert}$ is in $\mathrm{BP}\cdot\\#\mathrm{P}$
 (Theorem 1.4) and in $\\#\mathrm{P}/\mathrm{poly}$ (Remark 5.8). It is in
 $\\#\mathrm{P}^{\mathrm{NP}}$ with one NP query per nondeterministic branch
 (Theorem 1.7), the threshold problem with polynomially bounded threshold is in
-NP (Corollary 1.8), and under Zimand's circuit hardness hypothesis
+NP (Corollary 1.8), and under Zimand's circuit hardness hypothesis or Korten
+and Santhanam's strong hardness hypothesis $\mathsf{SH}(\mathrm{NP},1)$,
 $\mathrm{Schubert}$ is in $\\#\mathrm{P}$, $\\#\mathrm{P}$-complete under metric
 reductions, and has a polynomial-time parsimonious reduction to
 $\\#\mathrm{SAT}$ (Theorem 1.9).
@@ -35,22 +36,24 @@ Pieri rule, the nullity of the zero sets of real-analytic functions, the
 parsimonious Cook–Levin theorem, the range-avoidance construction of Chen,
 Hirahara, Li and Ren, Milnor's bound on the components of real algebraic sets, a
 roadmap bound on the length of paths in them, Renegar's parallel quantifier
-elimination, Neff's parallel root approximation and Borodin's simulation of
-circuits in small space. Every other
+elimination, Neff's parallel root approximation, Borodin's simulation of
+circuits in small space and the prime isolation lemma of Buhrman, Fortnow and
+Laplante. Every other
 statement of the paper is formalized too: its definitions, lemmas, the
-displayed equations its proofs use and the claims made in its prose, 175
+displayed equations its proofs use and the claims made in its prose, 178
 entries in all, listed in [docs/STATEMENTS.md](docs/STATEMENTS.md). Five
 statements that rest on results of other authors, and that no proof uses, are
 not formalized (see [Every other statement](#every-other-statement)).
 
 These results are proved with no hypotheses beyond Lean's standard axioms,
-except that Theorem 1.9 and Proposition 6.7 assume Zimand's circuit
-hardness hypothesis, as in the paper. The hypothesis is a hypothesis of the Lean
-theorems, not an axiom. The development uses Lean **4.35.0-rc3**, a pinned
+except that Theorem 1.9 assumes Zimand's circuit hardness hypothesis or
+$\mathsf{SH}(\mathrm{NP},1)$, Proposition 6.7 assumes Zimand's hypothesis and
+Proposition A.1 assumes $\mathsf{SH}(\mathrm{NP},1)$, as in the paper. These
+hypotheses are hypotheses of the Lean theorems, not axioms. The development uses Lean **4.35.0-rc3**, a pinned
 version of **Mathlib**, and the **Tau Ceti** library. Lean 4.35.0-rc3 is a
 release candidate; the pin may move to the stable Lean 4.35.0 release.
 
-Its eighteen general libraries are independent of the paper and may be of use
+Its nineteen general libraries are independent of the paper and may be of use
 beyond it; see [Libraries](#libraries).
 
 ## AI assistance and verification
@@ -85,7 +88,7 @@ open Sandwich
 #check adviceCounting_spec
 #check oracleCounting_spec
 #check threshold_spec
-#check zimandSchubert
+#check conditionalSchubert
 ```
 
 Names below are relative to the namespace `Sandwich` of the paper. Names in the
@@ -146,6 +149,7 @@ written in binary.
 | $\mathrm{E}$; $\mathrm{PSPACE}$-complete | `RelativizedClasses.E`; `RelativizedClasses.PSPACEComplete` |
 | Boolean circuits with membership gates | `RelativizedClasses.OracleCircuit` |
 | Zimand's circuit hardness hypothesis | `RelativizedClasses.ZimandCircuit` |
+| Korten and Santhanam's $\mathsf{SH}(\mathrm{NP},1)$ | `StrongHardness.StrongHardnessNP` |
 
 ### Theorem 1.1: $\\#\mathrm{SAT}$ modulo $2^s$ on single-cycle Pieri inputs
 
@@ -454,17 +458,19 @@ $\mathrm{ACC}\_{\mathrm{low}}$ for $s=1$. These declarations are in
 | `schubertThreshold`, `boundedSchubertThreshold` | The problem and its restriction |
 | `thresholdVerifier_mem_P`, `thresholdVerifier_sound`, `thresholdCertificate_exists` | The verifier and its certificates |
 
-### Theorem 1.9: counting under Zimand's hypothesis
+### Theorem 1.9: counting under a hardness hypothesis
 
-Under Zimand's circuit hardness hypothesis, $\mathrm{Schubert}\in\\#\mathrm{P}$.
+Under either Zimand's circuit hardness hypothesis or Korten and Santhanam's
+$\mathsf{SH}(\mathrm{NP},1)$, $\mathrm{Schubert}\in\\#\mathrm{P}$.
 Consequently, $\mathrm{Schubert}$ is $\\#\mathrm{P}$-complete under
 polynomial-time metric reductions and admits a deterministic polynomial-time
 parsimonious reduction to $\\#\mathrm{SAT}$.
 
-Zimand's hypothesis is a hypothesis of this theorem, not an axiom of the
-formalization: `zimandSchubert` proves the implication
-`RelativizedClasses.ZimandCircuit → ZimandSchubertConclusion`. The hypothesis
-is the one stated in the paper:
+The two hypotheses are hypotheses of this theorem, not axioms of the
+formalization: `conditionalSchubert` proves the implication
+`RelativizedClasses.ZimandCircuit ∨ StrongHardness.StrongHardnessNP →
+ZimandSchubertConclusion`, and `zimandSchubert` is its case under Zimand's
+hypothesis. The hypotheses are the ones stated in the paper:
 
 - `RelativizedClasses.ZimandCircuit`: there are a language $\mathrm{Hard}$ in
   $\mathrm E=\mathrm{DTIME}(2^{O(k)})$, a language $\mathrm{SpaceComplete}$
@@ -474,6 +480,14 @@ is the one stated in the paper:
   (`RelativizedClasses.OracleCircuit`) that decides $\mathrm{Hard}$ on
   $\lbrace0,1\rbrace^k$ has size $S$ with $2^k\le S^c$, the size counting the
   gates and the input wires of the membership gates.
+- `StrongHardness.StrongHardnessNP`: there are positive integers $p$ and $q$
+  such that, for every admissible time bound $T$ and output length $\ell$
+  (`StrongHardness.HardnessBounds`), some family of words $f\_n$ of length
+  $\ell(n)$ is printed from $1^n$ by a deterministic machine within time $T(n)$,
+  while for each deterministic machine with a $\mathrm{SAT}$ oracle, from some
+  $n$ on, no run of $t$ steps with $t^q\le T(n)^p$ and advice of length $m$ with
+  $m^q\le\ell(n)^p$ prints $f\_n$ from $1^n$. This is the paper's hypothesis
+  with $\epsilon=p/q$; for a polynomial time bound, $\ell(n)=n$.
 
 Writing the exponent as $\delta=1/c$ gives the paper's $2^{\delta k}$;
 `RelativizedClasses.zimandHypotheses_spec` proves the hypothesis equivalent to
@@ -504,9 +518,29 @@ Renegar's quantifier elimination, Neff's approximation of real roots,
 Borodin's simulation of circuits in small space, and the
 parsimonious Cook–Levin theorem.
 
-These declarations are in `Sandwich`, `RelativizedClasses`, `Permanents` and
-`RealAlgebraicSets`
+Under $\mathsf{SH}(\mathrm{NP},1)$, Proposition A.1 computes such a pair
+instead, again as in the paper: the target is $t(f\_L)$ for the hard word $f\_L$
+of length $L=2^{D\lceil\log\_2 n\rceil}$, with tolerance $\tau/4$. Lemma 6.34
+bounds the number of words of length $L$ whose targets come within $\tau$ of
+an exceptional value, a polynomial-time certificate check accepts a set
+$\mathcal S$ of words with
+$\mathcal B\_{\tau/4}\subseteq\mathcal S\subseteq\mathcal B\_\tau$ (A.2), and a
+prime $p$ that isolates $f\_L$ in $\mathcal S$ (Buhrman, Fortnow and Laplante)
+lets a machine with a $\mathrm{SAT}$ oracle recover $f\_L$ bit by bit from the
+advice $(n,p,f\_L\bmod p)$, which the hypothesis forbids for large $n$ if
+$f\_L\in\mathcal B\_{\tau/4}$. The isolation lemma is proved here as well.
+
+These declarations are in `Sandwich`, `RelativizedClasses`, `StrongHardness`,
+`LinearProgramming`, `Permanents` and `RealAlgebraicSets`
 ([ConditionalCountingTheorem.lean](SchubertSandwich/Paper/ConditionalCountingTheorem.lean),
+[ShnpTargetSelection.lean](SchubertSandwich/Paper/ShnpTargetSelection.lean),
+[ShnpQuarterTarget.lean](SchubertSandwich/Paper/ShnpQuarterTarget.lean),
+[ShnpTableBitCount.lean](SchubertSandwich/Paper/ShnpTableBitCount.lean),
+[ShnpCertifier.lean](SchubertSandwich/Paper/ShnpCertifier.lean),
+[PrimeIsolation.lean](SchubertSandwich/StrongHardness/PrimeIsolation.lean),
+[IsolatingDecoder.lean](SchubertSandwich/StrongHardness/IsolatingDecoder.lean),
+[HardnessHypothesis.lean](SchubertSandwich/StrongHardness/HardnessHypothesis.lean),
+[SylvesterCriterion.lean](SchubertSandwich/LinearProgramming/Matrix/SylvesterCriterion.lean),
 [ConditionalTargetSelection.lean](SchubertSandwich/Paper/ConditionalTargetSelection.lean),
 [ConditionalUniformTargetSelection.lean](SchubertSandwich/Paper/ConditionalUniformTargetSelection.lean),
 [ConditionalRegularPersistence.lean](SchubertSandwich/Paper/ConditionalRegularPersistence.lean),
@@ -527,9 +561,11 @@ These declarations are in `Sandwich`, `RelativizedClasses`, `Permanents` and
 
 | Declaration | Result |
 | --- | --- |
-| `zimandSchubert` | All of Theorem 1.9 |
-| `ZimandSchubert`, `ZimandSchubertConclusion` | The implication and its conclusion |
+| `conditionalSchubert` | All of Theorem 1.9 |
+| `ConditionalSchubert`, `ZimandSchubertConclusion` | The implication and its conclusion |
+| `zimandSchubert`, `ZimandSchubert` | The case of Zimand's hypothesis |
 | `RelativizedClasses.ZimandCircuit` | Zimand's circuit hardness hypothesis |
+| `StrongHardness.StrongHardnessNP` | Korten and Santhanam's $\mathsf{SH}(\mathrm{NP},1)$ |
 | `RelativizedClasses.zimandHypotheses_spec` | The hypothesis is equivalent to its version with a real exponent and implies $\mathrm{PSPACE}\ne\mathrm{EXP}$ |
 | `evIm_regularFiber_count` | Lemma 6.2 |
 | `shiftedTargetExactCount_spec` | Lemma 6.3 |
@@ -539,17 +575,22 @@ These declarations are in `Sandwich`, `RelativizedClasses`, `Permanents` and
 | `Permanents.parsimonious_cookLevin`, `Permanents.sharpP_parsimonious_circuitCNF` | The parsimonious Cook–Levin theorem |
 | `RealAlgebraicSets.componentCount_le_milnor` | Milnor's bound |
 | `RealAlgebraicSets.componentPathLength` | The roadmap bound on path lengths |
+| `shnpTargetSelection` | Proposition A.1 |
+| `exists_shnpCertifier` | The certified cover (A.2) |
+| `exists_nearExceptionalWords_card` | The bound on $\lvert\mathcal B\_\tau\rvert$ from Lemma 6.34 |
+| `StrongHardness.exists_isolating_prime` | The isolating prime of Buhrman, Fortnow and Laplante |
+| `StrongHardness.exists_isolatingDecoder` | The decoder with a $\mathrm{SAT}$ oracle |
 
 ### Every other statement
 
 Every other statement of the paper is formalized as well, with five exceptions described
 below. The formalized statements comprise:
 
-- the definitions of Sections 1 to 6, among them the input encoding, the classes $\\#\mathrm{P}$, $\mathrm{GapP}$, $\oplus\mathrm{P}$ and $\mathrm{BP}\cdot\\#\mathrm{P}$, the reductions, the Schubert evaluation map, the target coordinates, the cube predicates and the oracle machines of Section 6.3;
-- the lemmas, propositions and corollaries of Sections 2 to 6;
+- the definitions of Sections 1 to 6 and Appendix A, among them the input encoding, the classes $\\#\mathrm{P}$, $\mathrm{GapP}$, $\oplus\mathrm{P}$ and $\mathrm{BP}\cdot\\#\mathrm{P}$, the reductions, the Schubert evaluation map, the target coordinates, the cube predicates, the oracle machines of Section 6.3 and Korten and Santhanam's $\mathsf{SH}(\mathrm{NP},1)$;
+- the lemmas, propositions and corollaries of Sections 2 to 6 and Appendix A;
 - the displayed equations their proofs use;
 - the claims made in the paper's prose;
-- the results it cites, among them the transversality of generic translates (the paper's use of Kleiman's theorem), the Haar-nullity of non-general unitary pairs (Serre), the covering of Schubert varieties by Bott–Samelson images (Anderson and Fulton), Springer's multiplication rule, the evaluation of sine and cosine to $b$ bits (Brent and Zimmermann), Monk's rule, Macdonald's block-sum formula, the two-box column Pieri rule (Sottile), the reduction of the permanent to $3$-CNF (Welsh), Valiant's theorem, the parsimonious Cook–Levin theorem, the construction of Chen, Hirahara, Li and Ren, Milnor's bound, the quadratic encoding of arithmetic, Renegar's quantifier elimination, Neff's root approximation, and Borodin's evaluation of circuits in small space.
+- the results it cites, among them the transversality of generic translates (the paper's use of Kleiman's theorem), the Haar-nullity of non-general unitary pairs (Serre), the covering of Schubert varieties by Bott–Samelson images (Anderson and Fulton), Springer's multiplication rule, the evaluation of sine and cosine to $b$ bits (Brent and Zimmermann), Monk's rule, Macdonald's block-sum formula, the two-box column Pieri rule (Sottile), the reduction of the permanent to $3$-CNF (Welsh), Valiant's theorem, the parsimonious Cook–Levin theorem, the construction of Chen, Hirahara, Li and Ren, Milnor's bound, the quadratic encoding of arithmetic, Renegar's quantifier elimination, Neff's root approximation, Borodin's evaluation of circuits in small space, and the prime isolation lemma of Buhrman, Fortnow and Laplante.
 
 [docs/STATEMENTS.md](docs/STATEMENTS.md) lists each statement, in the order of
 the paper, with its Lean declarations and a short note where the Lean
@@ -569,9 +610,8 @@ coefficient (it uses Valiant's algorithm for the permanent modulo $2^k$).
 
 ## Libraries
 
-The Lean library `SchubertSandwich` is divided into nineteen parts. The first
-eighteen are general libraries and do not import the nineteenth, which contains
-the paper. `LinearProgramming`, `RationalRotations`, `FlagVarieties`,
+The Lean library `SchubertSandwich` is divided into twenty parts. Nineteen are
+general libraries and do not import the twentieth, which contains the paper. `LinearProgramming`, `RationalRotations`, `FlagVarieties`,
 `AnalyticNullSets`, `PolynomialSystems` and `CubeCovers` import no other
 library. `Encodings` builds on `LinearProgramming`; `DyadicEvaluation` on
 `LinearProgramming`, `Encodings` and `RationalRotations`; `Permutations` on
@@ -583,7 +623,8 @@ library. `Encodings` builds on `LinearProgramming`; `DyadicEvaluation` on
 `CubeCovers` and `Encodings`; `RelativizedClasses` on `Encodings` and
 `LinearProgramming`; `AlgebraicAlgorithms` on `Encodings`, `LinearProgramming`,
 `PolynomialSystems`, `RealAlgebraicSets` and `RelativizedClasses`; and
-`RangeAvoidance` and `Permanents` on `Encodings` and `RelativizedClasses`. The
+`RangeAvoidance`, `Permanents` and `StrongHardness` on `Encodings` and
+`RelativizedClasses`. The
 results of other papers that the paper cites are proved in these libraries, so
 a project can use them by importing the library, without the paper. Among them
 are Milnor's bound on the number of connected components of a real algebraic
@@ -592,7 +633,9 @@ quantifier elimination (`RealAlgebraicSets`); Neff's approximation of real
 roots and a uniform parallel form of Renegar's quantifier elimination (`AlgebraicAlgorithms`);
 Borodin's simulation of uniform circuits in small space, and Zimand's
 hypothesis with the separation $\mathrm{PSPACE}\ne\mathrm{EXP}$ that it gives
-(`RelativizedClasses`); the
+(`RelativizedClasses`); Korten and Santhanam's $\mathsf{SH}(\mathrm{NP},1)$
+and the prime isolation lemma of Buhrman, Fortnow and Laplante
+(`StrongHardness`); the
 parsimonious Cook–Levin theorem and Valiant's theorem on the zero-one permanent
 (`Permanents`); the range-avoidance construction of Chen, Hirahara, Li and Ren
 (`RangeAvoidance`); Monk's rule, Macdonald's block-sum formula, the two-box
@@ -606,18 +649,22 @@ Zimmermann (`DyadicEvaluation`).
 ### The LinearProgramming library
 
 [SchubertSandwich/LinearProgramming/](SchubertSandwich/LinearProgramming)
-(namespace `LinearProgramming`, 38 files) develops polynomial-time arithmetic
+(namespace `LinearProgramming`, 39 files) develops polynomial-time arithmetic
 on families of fixed-width integer words: sums, products, powers, factorials
 and quotients over polynomial ranges, vectors and matrices with polynomial-time
 entries, the fraction-free Bareiss elimination for determinants, exact rational
-inverses and row reduction, and a deterministic normalized row certifying that
-a matrix is singular or badly conditioned.
+inverses and row reduction, a deterministic normalized row certifying that
+a matrix is singular or badly conditioned, and Sylvester's criterion for
+positive definiteness, with the test of a lower bound on the least singular
+value that it gives.
 
 | Declaration | Result |
 | --- | --- |
 | `LinearProgramming.WordFn`, `LinearProgramming.WordFn.sum`, `LinearProgramming.WordFn.prod` | Integer families computable in polynomial time, closed under sums and products over polynomial ranges |
 | `LinearProgramming.det_eq_mul_det_schur`, `LinearProgramming.bareissEntry_wordFn` | One step of Gaussian elimination, and the Bareiss entries in polynomial time |
 | `LinearProgramming.slabNormal`, `LinearProgramming.slabNormal_bad_row_bound` | A normalized row $\lambda$ with $\lVert\lambda A\rVert\_1$ small when $A$ is singular or badly conditioned |
+| `LinearProgramming.posDef_iff_leadingMinor_pos` | Sylvester's criterion: a real symmetric matrix is positive definite if and only if its leading principal minors are positive |
+| `LinearProgramming.exists_unit_norm_le_iff_not_posDef` | For $c\ge0$, $\lVert Mx\rVert\le c$ for some unit vector $x$ if and only if $M^\top M-c^2I$ is not positive definite |
 
 ### The Encodings library
 
@@ -928,14 +975,16 @@ cubes, and the polynomial-time serialization of integer vectors.
 ### The RelativizedClasses library
 
 [SchubertSandwich/RelativizedClasses/](SchubertSandwich/RelativizedClasses)
-(namespace `RelativizedClasses`, 228 files) defines counting classes over
+(namespace `RelativizedClasses`, 258 files) defines counting classes over
 complexitylib's polynomial-time classes: $\\#\mathrm{P}$ as counts of accepted
 witnesses of polynomial length, with zero padding, $\mathrm{GapP}$ and
 $\oplus\mathrm{P}$; polynomial-time metric reductions, which make one exact
 query, and adaptive reductions, with their composition and the associated
 hardness and completeness; computations relative to an oracle language with
-adaptive query transcripts and their one-query versions, and deterministic
-machines with a membership oracle for a set of natural numbers; randomized
+adaptive query transcripts and their one-query versions, deterministic
+machines with a membership oracle for a set of natural numbers, and
+multitape oracle machines with advice that print an output within a step
+bound, with their composition, iteration and running times; randomized
 exact counting $\mathrm{BP}\cdot\\#\mathrm{P}$ and counting with advice
 $\\#\mathrm{P}/\mathrm{poly}$; $\mathrm{NP}$ certificates and deterministic
 computation tableaux; Zimand's circuit hardness hypothesis, the separation
@@ -954,6 +1003,7 @@ the addresses in the description.
 | `RelativizedClasses.SharpPPoly`, `RelativizedClasses.mem_SharpPPoly_of_goodSeeds` | $\\#\mathrm{P}/\mathrm{poly}$, and membership from a common good seed |
 | `RelativizedClasses.ZimandCircuit` | Zimand's hypothesis: a language in $\mathrm{E}$ needing oracle circuits of size $2^{k/c}$ with membership gates for a $\mathrm{PSPACE}$-complete language, at every large input length $k$ |
 | `RelativizedClasses.pspace_ne_exp_of_zimandCircuit` | $\mathrm{PSPACE}\ne\mathrm{EXP}$ under Zimand's hypothesis |
+| `RelativizedClasses.TimedOracleMachine`, `RelativizedClasses.TimedOracleMachine.PrintsAt` | Oracle machines with advice, and printing an output in a given number of steps |
 | `RelativizedClasses.LogSpaceUniform`, `RelativizedClasses.borodinIndexedSimulation` | Log-space uniformity, and Borodin's simulation of uniform circuits in small workspace |
 
 ### The AlgebraicAlgorithms library
@@ -1023,15 +1073,33 @@ allocations and interval matrices.
 | `Permanents.intervalMatrix_spec` | Interval matrices, and the permanent as the number of perfect matchings |
 | `Permanents.AllocationIntervals.permanent_eq` | For $2S$ labeled jobs with allowed intervals of sites $1,\ldots,S$, the permanent of the labeled allocation matrix is $2^S$ times the number of allocations with two jobs at each site |
 
-SchubertPolynomials is at version 0.2.0 and each of the other seventeen
-general libraries at version 0.1.0. Each imports only Mathlib, Tau Ceti, the
+### The StrongHardness library
+
+[SchubertSandwich/StrongHardness/](SchubertSandwich/StrongHardness) (namespace
+`StrongHardness`, 20 files) states Korten and Santhanam's strong hardness
+hypothesis $\mathsf{SH}(\mathrm{NP},1)$ for deterministic printers and
+printers with a $\mathrm{SAT}$ oracle and advice, derives its case for the
+polynomial clocks $(L+1)^K$, and proves the tools for recovering a word from a
+short description: the prime isolation lemma of Buhrman, Fortnow and Laplante,
+and a machine with a $\mathrm{SAT}$ oracle that recovers the unique certified
+word in a residue class, one $\mathrm{NP}$ query per bit.
+
+| Declaration | Result |
+| --- | --- |
+| `StrongHardness.StrongHardnessNP`, `StrongHardness.HardnessBounds`, `StrongHardness.HardForSATPrinters` | $\mathsf{SH}(\mathrm{NP},1)$, the admissible clocks and output lengths, and hardness against $\mathrm{SAT}$-oracle printers with advice |
+| `StrongHardness.StrongHardnessNP.polynomialWords` | Hard words for every polynomial clock $(L+1)^K$, with exponents independent of $K$ |
+| `StrongHardness.exists_isolating_prime` | Prime isolation: for a set $S$ of integers below $2^L$ and $a\in S$, some prime $p\le4\lvert S\rvert L^2$ has $x\equiv a\pmod p$ only for $x=a$ in $S$ |
+| `StrongHardness.exists_isolatingDecoder` | A fixed $\mathrm{SAT}$-oracle machine prints the unique certified word of length $L$ in a residue class from the advice $(n,p,a\bmod p)$, in time polynomial in $L$ |
+
+SchubertPolynomials, LinearProgramming and RelativizedClasses are at version
+0.2.0 and each of the other sixteen general libraries at version 0.1.0. Each imports only Mathlib, Tau Ceti, the
 vendored complexitylib files and the libraries it builds on.
 [LIBRARY_MANIFEST.json](LIBRARY_MANIFEST.json) records their folders, their
 namespaces and the SHA-256 hash of every file.
 
 ### The paper
 
-[SchubertSandwich/Paper/](SchubertSandwich/Paper) (namespace `Sandwich`, 720
+[SchubertSandwich/Paper/](SchubertSandwich/Paper) (namespace `Sandwich`, 733
 files) contains every result of the paper, as described above. Its files cover
 the input encoding and the function $\mathrm{Schubert}$, with its membership
 in $\mathrm{GapP}$; the reductions of Section 2 from $\\#\mathrm{SAT}$ to
@@ -1040,7 +1108,7 @@ Schubert evaluation map and its bounds in Section 3; the certified cubes, the
 witness sets and the pointwise bounds of Section 4; the short descriptions of
 discrepancy pairs, the expected gap, the sandwich theorem and exact counting
 with one $\mathrm{NP}$ query in Section 5; and the conditional membership in
-$\\#\mathrm{P}$ of Section 6. The general geometric, algebraic and
+$\\#\mathrm{P}$ of Section 6 and Appendix A. The general geometric, algebraic and
 complexity-theoretic results that the paper uses are proved in the libraries.
 
 ## Build and verify
@@ -1062,9 +1130,9 @@ On Windows, `py -3` can replace `python`; a short project path is recommended.
 The first setup requires internet access and space for Lean and Mathlib.
 The first command downloads public dependency caches. The Python helper first
 has Lake build the Tau Ceti modules used here and the vendored complexitylib
-files, then recompiles all **4302 local Lean modules** in dependency order, and
+files, then recompiles all **4366 local Lean modules** in dependency order, and
 exits with a nonzero status if a module fails. With 6 jobs the full build
-took about 5 hours on a laptop; 3 jobs use less memory and take longer.
+took about 5½ hours on a laptop; 3 jobs use less memory and take longer.
 
 To resume an interrupted build, or to check that every module was compiled
 from the current sources:
@@ -1077,10 +1145,10 @@ python build.py --check
 A standard `lake build` target is also configured.
 
 The audit prints the transitive axiom dependencies of every declaration listed
-in [docs/STATEMENTS.md](docs/STATEMENTS.md), 824 declarations in all.
+in [docs/STATEMENTS.md](docs/STATEMENTS.md), 852 declarations in all.
 The expected axioms are only `propext`, `Classical.choice`, and `Quot.sound`.
-Zimand's hypothesis is not an axiom: it is a hypothesis of Theorem 1.9 and of
-Proposition 6.7, stated as a `Prop`.
+Zimand's hypothesis and $\mathsf{SH}(\mathrm{NP},1)$ are not axioms: they are
+hypotheses of Theorem 1.9 and of Propositions 6.7 and A.1, stated as `Prop`s.
 
 Recorded checks:
 
@@ -1099,7 +1167,7 @@ updating the hash inventory before that integrity check can pass again.
 
 ## Source layout
 
-- `SchubertSandwich/<Library>/`: the eighteen general libraries described
+- `SchubertSandwich/<Library>/`: the nineteen general libraries described
   above, one folder each.
 - `SchubertSandwich/Paper/`: the paper. The main results are in
   `SATCountingMetric.lean` (Theorem 1.1), `SATParityReduction.lean`
@@ -1110,8 +1178,8 @@ updating the hash inventory before that integrity check can pass again.
   `ConditionalCountingTheorem.lean` (Theorem 1.9). Supporting files are grouped
   by name: those beginning with Pieri, Interval and Restricted serve Section 2,
   Dyadic the evaluations of Section 3, Compression the decoder and the seed map
-  of Section 5, and Conditional, with the folders `ConditionalBox/`,
-  `ConditionalDecoder/` and `TargetPrefix/`, Section 6.
+  of Section 5, Conditional, with the folders `ConditionalBox/`,
+  `ConditionalDecoder/` and `TargetPrefix/`, Section 6, and Shnp Appendix A.
 - `SchubertSandwich/Paper/Main.lean`: imports every result of the paper.
 - `SchubertSandwich/Paper/Audit.lean`: the audit described above.
 - `vendor/complexitylib/`: 229 vendored source files of complexitylib, with
